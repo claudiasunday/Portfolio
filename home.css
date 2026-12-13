@@ -47,12 +47,24 @@ body.home2 .nav-cta {
 }
 
 /* HERO — latest case study */
-body.home2 .h2Hero { padding-top: 48px; }
+body.home2 .h2Hero { padding-top: 16px; }
 .h2HeroMedia {
     display: block; position: relative; aspect-ratio: 1705 / 919; /* the image's own ratio: nothing cropped */
     border-radius: 28px; overflow: hidden; background: #E9E9E4;
 }
 .h2HeroMedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+/* Wide, shorter hero: the whole image is shown centred and the sides continue its gradient
+   (each side follows its edge column top to bottom). Image is 1705x919, so at 2.72:1 it takes the central 68%. */
+@media (min-width: 721px) {
+    .h2HeroMedia {
+        aspect-ratio: 2.72 / 1;
+        background:
+            linear-gradient(180deg, rgb(200,234,234), rgb(220,245,245)) left / 17% 100% no-repeat,
+            linear-gradient(180deg, rgb(220,245,245), rgb(239,255,255)) right / 17% 100% no-repeat,
+            #D8F2F2;
+    }
+    .h2HeroMedia img { object-fit: contain; }
+}
 .h2HeroMedia:hover img { transform: scale(1.02); }
 .h2Chip {
     position: absolute; left: 24px; bottom: 24px;
@@ -68,7 +80,7 @@ body.home2 .h2Hero { padding-top: 48px; }
 }
 
 /* ABOUT */
-body.home2 .h2About { padding-top: 120px; }
+body.home2 .h2About { padding-top: 64px; }
 .h2Statement {
     font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
     font-size: clamp(40px, 5.4vw, 78px); line-height: 1.08; letter-spacing: -0.04em; color: var(--h2-ink);
@@ -139,9 +151,10 @@ body.home2 .h2How { padding-top: 140px; }
 .h2HowGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .h2HowCard {
     background: #fff; border-radius: 24px; padding: 32px; min-height: 280px; box-sizing: border-box;
-    display: flex; flex-direction: column; justify-content: space-between;
+    display: flex; flex-direction: column; justify-content: flex-start;
 }
-.h2HowNum { font-size: 14px; color: var(--h2-muted); }
+/* fixed gap under the number so the three titles start on the same line */
+.h2HowNum { font-size: 14px; color: var(--h2-muted); margin-bottom: 96px; }
 .h2HowCard h3 {
     margin: 0 0 10px; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
     font-size: clamp(30px, 2.8vw, 40px); letter-spacing: -0.03em; line-height: 1.05; color: var(--h2-ink);
@@ -182,13 +195,14 @@ body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
     body.home2 .navInner { padding: 12px 20px; }
     .h2Facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .h2HowGrid { grid-template-columns: minmax(0, 1fr); }
-    .h2HowCard { min-height: 200px; }
+    .h2HowCard { min-height: 0; }
+    .h2HowNum { margin-bottom: 40px; }
 }
 @media (max-width: 720px) {
     body.home2 section, body.home2 .h2Hero, body.home2 .h2Footer { padding-left: 20px; padding-right: 20px; }
-    body.home2 .h2Hero { padding-top: 16px; }
+    body.home2 .h2Hero { padding-top: 8px; }
     .h2HeroMedia { border-radius: 20px; }
-    body.home2 .h2About { padding-top: 64px; }
+    body.home2 .h2About { padding-top: 40px; }
     .h2Facts { margin-top: 48px; gap: 20px; }
     body.home2 .h2Work, body.home2 .h2How { padding-top: 88px; }
     .h2WorkHead { padding: 0 20px; }
