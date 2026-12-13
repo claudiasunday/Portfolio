@@ -75,12 +75,12 @@ li b { font-weight: 500; color: var(--ink); }
 
 /* skills as the home "How I work" cards: white / beige / black */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: auto; padding-top: 4.5mm; }
-.card { background: #fff; border-radius: 4mm; padding: 4mm 4.5mm; min-height: 27mm; display: flex; flex-direction: column; }
+.card { background: #fff; border-radius: 4mm; padding: 4mm 4.5mm; min-height: 0; display: flex; flex-direction: column; }
 .card.beige { background: var(--beige); }
 .card.dark { background: var(--ink); color: #fff; }
 .card .num { font-size: 7.2pt; color: var(--muted); }
 .card.dark .num { color: #BDBDBD; }
-.card h4 { margin: 5mm 0 1.4mm; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 12pt; letter-spacing: -0.025em; }
+.card h4 { margin: 0 0 1.6mm; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 12pt; letter-spacing: -0.025em; }
 .card p { margin: 0; color: #444; line-height: 1.5; }
 .card.dark p { color: #D4D4D4; }
 .card p .muted { color: var(--grey); }
@@ -172,17 +172,14 @@ li b { font-weight: 500; color: var(--ink); }
 
     <div class="cards">
         <div class="card">
-            <span class="num">01</span>
             <h4>Languages</h4>
             <p>Catalan <span class="muted">· Native</span><br>Spanish <span class="muted">· Native</span><br>English <span class="muted">· Advanced</span><br>French <span class="muted">· Fluent</span></p>
         </div>
         <div class="card beige">
-            <span class="num">02</span>
             <h4>Technical skills</h4>
             <p>Figma<br>Adobe Illustrator &amp; Photoshop<br>User research &amp; testing</p>
         </div>
         <div class="card dark">
-            <span class="num">03</span>
             <h4>Build</h4>
             <p>HTML · CSS · Pug · Sass<br>AI-assisted development <span style="white-space:nowrap">(Claude Code)</span><br>3D product viewers · Git</p>
         </div>
