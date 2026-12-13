@@ -74,7 +74,7 @@
             <a href="about.html" class="h2Btn h2BtnOutline" data-i18n="ctaCV">View CV</a>
         </div>
         <dl class="h2Facts">
-            <div><dt data-i18n="factBasedLabel">Based in</dt><dd>Barcelona</dd></div>
+            <div><dt data-i18n="factBasedLabel">Based in</dt><dd>Barcelona <span class="h2FactNote" data-i18n="factRemote">· Open to remote work</span></dd></div>
             <div><dt data-i18n="factRoleLabel">Latest role</dt><dd data-i18n="factRole">Product designer at Dogfy Diet</dd></div>
             <div><dt data-i18n="factFocusLabel">Focus</dt><dd>UX/UI · Design Systems · Research</dd></div>
             <div><dt data-i18n="factLangLabel">Languages</dt><dd data-i18n="factLang">English, Spanish, Catalan</dd></div>
@@ -93,6 +93,14 @@
             </div>
         </div>
         <div class="h2Rail" id="workRail">
+            <!-- Rebranding Dogfy Diet: grey placeholder until the cover image is ready.
+                 To add it: put an <img src="..." alt="Rebranding Dogfy Diet" loading="lazy"> inside .h2CardMedia,
+                 and turn this <div> into <a href="..."> when the case page exists. -->
+            <div class="h2Card h2CardStatic">
+                <span class="h2CardMedia h2Placeholder" style="background:#E4E4E0"><span class="h2Chip" data-i18n="wipLabel">Work in progress</span></span>
+                <span class="h2CardName">Rebranding Dogfy Diet</span>
+                <span class="h2CardTag">Design System · Website · App</span>
+            </div>
             <a class="h2Card" href="9grup.html" data-track="card_click" data-project="9grup" data-location="rail">
                 <span class="h2CardMedia" style="background:#E3ECF8"><img src="Card1.png" alt="9Grup SaaS project" loading="lazy"></span>
                 <span class="h2CardName">9Grup SaaS</span>
@@ -106,13 +114,15 @@
             <a class="h2Card" href="glashh.html" data-track="card_click" data-project="glashh" data-location="rail">
                 <span class="h2CardMedia" style="background:#DDF0E4"><img src="Card3.png" alt="Glashh project" loading="lazy"></span>
                 <span class="h2CardName">Glashh</span>
-                <span class="h2CardTag">Branding · Iterations</span>
+                <span class="h2CardTag">Branding · MVP</span>
             </a>
-            <a class="h2Card" href="https://claudiasunday.github.io/ceramica-cenotipia/" target="_blank" rel="noopener">
-                <span class="h2CardMedia" style="background:#E9E9E4"><img src="ceramics-vases.jpg" alt="Cianotipia &amp; Cerámica project" loading="lazy"></span>
+            <!-- Work in progress: not clickable for now. To link it again, turn this <div> back into
+                 <a href="https://claudiasunday.github.io/ceramica-cenotipia/" target="_blank" rel="noopener"> and drop h2CardStatic + the chip. -->
+            <div class="h2Card h2CardStatic">
+                <span class="h2CardMedia" style="background:#E9E9E4"><img src="ceramics-vases.jpg" alt="Cianotipia &amp; Cerámica project" loading="lazy"><span class="h2Chip" data-i18n="wipLabel">Work in progress</span></span>
                 <span class="h2CardName" data-i18n="cianotipiaTitle">Cianotipia &amp; Cerámica</span>
                 <span class="h2CardTag">Personal · Craft process</span>
-            </a>
+            </div>
             <a class="h2Card" href="dogfy.html" data-track="card_click" data-project="dogfy" data-location="rail">
                 <span class="h2CardMedia" style="background:#F1E7DD"><img src="dogfy-cancel-hero.jpg" alt="Dogfy Diet project" loading="lazy"></span>
                 <span class="h2CardName">Dogfy Diet</span>
@@ -336,7 +346,7 @@
             var pageDict = {
                 en: {
                     navAboutShort: "About", navWriteMe: "Write me", heroLatest: "Latest · Dogfy Diet", aboutLabel: "About me",
-                    factBasedLabel: "Based in", factRoleLabel: "Latest role", factRole: "Product designer at Dogfy Diet", factFocusLabel: "Focus", factLangLabel: "Languages", factLang: "English, Spanish, Catalan",
+                    factBasedLabel: "Based in", factRemote: "· Open to remote work", wipLabel: "Work in progress", factRoleLabel: "Latest role", factRole: "Product designer at Dogfy Diet", factFocusLabel: "Focus", factLangLabel: "Languages", factLang: "English, Spanish, Catalan",
                     workLabel: "Work", workHeading: "Products I've shaped, from research to release.",
                     howLabel: "How I work", how1Title: "Questions first", how1Desc: "Customer research and A/B tests before pixels.",
                     how2Title: "Systems second", how2Desc: "Design systems that keep design and front-end in sync.",
@@ -372,7 +382,7 @@
                 },
                 es: {
                     navAboutShort: "Sobre mí", navWriteMe: "Escríbeme", heroLatest: "Lo último · Dogfy Diet", aboutLabel: "Sobre mí",
-                    factBasedLabel: "Vivo en", factRoleLabel: "Último rol", factRole: "Product designer en Dogfy Diet", factFocusLabel: "Especialidad", factLangLabel: "Idiomas", factLang: "Inglés, castellano, catalán",
+                    factBasedLabel: "Vivo en", factRemote: "· Abierta a trabajar en remoto", wipLabel: "En proceso", factRoleLabel: "Último rol", factRole: "Product designer en Dogfy Diet", factFocusLabel: "Especialidad", factLangLabel: "Idiomas", factLang: "Inglés, castellano, catalán",
                     workLabel: "Trabajo", workHeading: "Productos que he diseñado, de la investigación al lanzamiento.",
                     howLabel: "Cómo trabajo", how1Title: "Preguntas primero", how1Desc: "Investigación con clientes y A/B tests antes que píxeles.",
                     how2Title: "Sistemas después", how2Desc: "Design systems que mantienen diseño y front-end sincronizados.",
@@ -408,7 +418,7 @@
                 },
                 ca: {
                     navAboutShort: "Sobre mi", navWriteMe: "Escriu-me", heroLatest: "El més recent · Dogfy Diet", aboutLabel: "Sobre mi",
-                    factBasedLabel: "Visc a", factRoleLabel: "Últim rol", factRole: "Product designer a Dogfy Diet", factFocusLabel: "Especialitat", factLangLabel: "Idiomes", factLang: "Anglès, castellà, català",
+                    factBasedLabel: "Visc a", factRemote: "· Oberta a treballar en remot", wipLabel: "En procés", factRoleLabel: "Últim rol", factRole: "Product designer a Dogfy Diet", factFocusLabel: "Especialitat", factLangLabel: "Idiomes", factLang: "Anglès, castellà, català",
                     workLabel: "Feina", workHeading: "Productes que he dissenyat, de la recerca al llançament.",
                     howLabel: "Com treballo", how1Title: "Preguntes primer", how1Desc: "Recerca amb clients i A/B tests abans que píxels.",
                     how2Title: "Sistemes després", how2Desc: "Design systems que mantenen disseny i front-end sincronitzats.",

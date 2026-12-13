@@ -36,7 +36,7 @@ body.home2 .navbar.scrolled .navInner { padding-top: 10px; padding-bottom: 10px;
         padding: 4px 0; font-size: 15px; font-weight: 400; letter-spacing: 0;
         color: var(--h2-muted); background: none;
     }
-    body.home2 .langToggle button + button::before { content: "·"; margin: 0 6px; color: var(--h2-muted); }
+    body.home2 .langToggle button + button::before { content: "\00B7"; margin: 0 6px; color: var(--h2-muted); }
     body.home2 .langToggle button.active { background: none; color: var(--h2-ink); font-weight: 500; }
     body.home2 .langToggle button:not(.active):hover { background: none; color: var(--h2-ink); }
 }
@@ -97,6 +97,7 @@ body.home2 .h2About { padding-top: 120px; }
 }
 .h2Facts dt { margin: 0 0 8px; font-size: 13px; color: var(--h2-muted); }
 .h2Facts dd { margin: 0; font-size: 17px; color: var(--h2-ink); }
+.h2FactNote { color: var(--h2-muted); }
 
 /* WORK rail */
 body.home2 .h2Work { max-width: none; padding: 140px 0 0; }
@@ -126,6 +127,9 @@ body.home2 .h2Work { max-width: none; padding: 140px 0 0; }
 .h2CardMedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
 .h2Contain img { object-fit: contain; padding: 24px 0; box-sizing: border-box; }
 .h2Card:hover .h2CardMedia img { transform: scale(1.03); }
+.h2CardMedia { position: relative; }
+.h2CardStatic { cursor: default; }
+.h2CardStatic:hover .h2CardMedia img { transform: none; }
 .h2CardName { font-size: 17px; font-weight: 500; }
 .h2CardTag { font-size: 14px; color: var(--h2-muted); }
 
@@ -152,6 +156,10 @@ body.home2 .h2How { padding-top: 140px; }
 body.home2 #ceramicsSection { padding-top: 140px; border-top: 0; }
 body.home2 #ceramicsSection > h2 { border-top: 1px solid var(--h2-line); padding-top: 48px; color: var(--h2-ink); }
 body.home2 #ceramicsSection .sub { color: var(--h2-muted); max-width: 720px; }
+/* the vase photo takes the height of the logo + text column, so both columns start and end together */
+@media (min-width: 721px) {
+    body.home2 .cgLeft { height: 0; min-height: max(460px, 100%); }
+}
 
 /* FOOTER */
 body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
