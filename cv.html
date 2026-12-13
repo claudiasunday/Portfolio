@@ -32,7 +32,7 @@ a { color: inherit; text-decoration: none; }
 .top .web { color: var(--muted); }
 
 /* statement, like the home h1 */
-.hero { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; margin-top: 6mm; }
+.hero { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; margin-top: 3mm; }
 .label { font-size: 7.6pt; color: var(--muted); margin: 0 0 2.2mm; }
 h1 {
     margin: 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
@@ -45,15 +45,15 @@ h1 img { height: 0.72em; vertical-align: -0.04em; margin-left: 0.22em; }
 .photo img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
 
 /* facts row, like the home "Based in / Latest role…" */
-.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 5mm 0 0; padding-top: 2.8mm; border-top: 1px solid var(--line); }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 4mm 0 0; padding-top: 2.6mm; border-top: 1px solid var(--line); }
 .facts dt { font-size: 7.2pt; color: var(--muted); margin-bottom: 0.6mm; }
 .facts dd { margin: 0; font-size: 8.4pt; }
 
 /* sections: sticky-title layout from About, title left, content right */
-.sec { display: grid; grid-template-columns: 34mm 1fr; gap: 6mm; margin-top: 4.5mm; padding-top: 2.8mm; border-top: 1px solid var(--line); }
+.sec { display: grid; grid-template-columns: 34mm 1fr; gap: 6mm; margin-top: 3.4mm; padding-top: 2.8mm; border-top: 1px solid var(--line); }
 h2 { margin: 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 11.5pt; letter-spacing: -0.02em; line-height: 1.15; }
 
-.job + .job { margin-top: 2.6mm; }
+.job + .job { margin-top: 3.6mm; }
 .jobHead { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
 h3 { margin: 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 10.2pt; letter-spacing: -0.015em; }
 h3 .m, .muted { color: var(--muted); }
@@ -61,12 +61,12 @@ h3 .m, .muted { color: var(--muted); }
 .place { font-size: 7.6pt; color: var(--grey); margin: 0 0 0.8mm; }
 ul { margin: 0; padding: 0; list-style: none; color: #444; }
 li { position: relative; padding-left: 3.2mm; }
-li + li { margin-top: 0.2mm; }
+li + li { margin-top: 0.5mm; }
 li::before { content: "·"; position: absolute; left: 0.6mm; color: var(--grey); }
 li b { font-weight: 500; color: var(--ink); }
 
 .edu { margin: 0; padding: 0; list-style: none; }
-.edu li { padding: 1.05mm 0; display: flex; justify-content: space-between; gap: 4mm; border-bottom: 1px solid var(--line); color: var(--ink); }
+.edu li { padding: 0.8mm 0; display: flex; justify-content: space-between; gap: 4mm; border-bottom: 1px solid var(--line); color: var(--ink); }
 .edu li:first-child { padding-top: 0; }
 .edu li::before { content: none; }
 .edu li:last-child { border-bottom: 0; padding-bottom: 0; }
@@ -74,20 +74,35 @@ li b { font-weight: 500; color: var(--ink); }
 .edu .s { color: var(--muted); }
 
 /* skills as the home "How I work" cards: white / beige / black */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: auto; padding-top: 4.5mm; }
-.card { background: #fff; border-radius: 4mm; padding: 4mm 4.5mm; min-height: 0; display: flex; flex-direction: column; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: auto; padding-top: 3.5mm; }
+.card { background: #fff; border-radius: 4mm; padding: 3.4mm 4.5mm; min-height: 0; display: flex; flex-direction: column; }
 .card.beige { background: var(--beige); }
 .card.dark { background: var(--ink); color: #fff; }
 .card .num { font-size: 7.2pt; color: var(--muted); }
 .card.dark .num { color: #BDBDBD; }
-.card h4 { margin: 0 0 1.6mm; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 12pt; letter-spacing: -0.025em; }
+.card h4 { margin: 0 0 1.6mm; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 11pt; letter-spacing: -0.025em; }
 .card p { margin: 0; color: #444; line-height: 1.5; }
 .card.dark p { color: #D4D4D4; }
 .card p .muted { color: var(--grey); }
 
-.foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 4mm; }
+.foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 3mm; }
 .talk { font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 14pt; letter-spacing: -0.035em; }
 .foot .contact { font-size: 8pt; color: var(--muted); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 1.2mm; margin-top: 1.6mm; }
+.chips span { padding: 0.4mm 1.8mm; border-radius: 99px; background: #fff; border: 1px solid var(--line); font-size: 7pt; color: var(--muted); line-height: 1.5; }
+/* Option B: timeline */
+
+.timeline { position: relative; padding-left: 5mm; }
+.timeline::before { content: ""; position: absolute; left: 0.9mm; top: 1.4mm; bottom: 1mm; width: 1px; background: var(--line); }
+.timeline .job { position: relative; }
+.timeline .job::before { content: ""; position: absolute; left: -5mm; top: 0.9mm; width: 2mm; height: 2mm; border-radius: 50%; background: var(--bg); border: 1.5px solid var(--ink); box-sizing: border-box; }
+.timeline .job:first-child::before { background: var(--ink); }
+.timeline .jobHead { display: block; }
+.timeline .date { display: block; font-size: 7pt; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 1mm; }
+.timeline .place { display: none; }
+.timeline h3 .loc { font-family: Inter, sans-serif; font-weight: 400; font-size: 7.6pt; color: var(--grey); letter-spacing: 0; margin-left: 1.5mm; }
+.timeline ul { margin-top: 2mm; }
 </style>
 </head>
 <body>
@@ -115,22 +130,24 @@ li b { font-weight: 500; color: var(--ink); }
 
     <section class="sec">
         <h2>Working history</h2>
-        <div>
+        <div class="timeline">
             <div class="job">
-                <div class="jobHead"><h3>Dogfy Diet <span class="m">· UX/UI Designer</span></h3><span class="date">Dec 2024 – present</span></div>
+                <div class="jobHead"><span class="date">Dec 2024 – present</span><h3>Dogfy Diet <span class="m">· UX/UI Designer</span><span class="loc">Barcelona</span></h3></div>
                 <p class="place">Barcelona</p>
+                <div class="chips"><span>UX/UI optimization</span><span>Cross-platform UX</span><span>Documentation</span><span>A/B testing</span><span>Marketing</span><span>UX QA</span></div>
                 <ul>
-                    <li><b>UX/UI optimization:</b> improved existing user flows and designed end-to-end experiences for new products.</li>
-                    <li><b>Platform consistency:</b> harmonized the UX/UI across platforms for a cohesive, seamless brand experience.</li>
-                    <li><b>UX documentation:</b> created and maintained UX documentation, style guides and design handoff specs.</li>
+                    <li><b>UX/UI optimization:</b> improved user flows and designed end-to-end experiences for new products.</li>
+                    <li><b>Platform consistency:</b> harmonized the UX/UI across platforms for a cohesive brand experience.</li>
+                    <li><b>UX documentation:</b> created and maintained UX docs, style guides and design handoff specs.</li>
                     <li><b>A/B testing:</b> designed, ran and analyzed A/B tests to validate design decisions with data.</li>
                     <li><b>Marketing collaboration:</b> co-created and integrated digital campaigns within the product.</li>
                     <li><b>UX QA &amp; IT alignment:</b> reviewed implementations with IT for functionality and high-fidelity design.</li>
                 </ul>
             </div>
             <div class="job">
-                <div class="jobHead"><h3>Mecexis Studio <span class="m">· UX Designer &amp; Engineer</span></h3><span class="date">May 2023 – Jan 2024</span></div>
+                <div class="jobHead"><span class="date">May 2023 – Jan 2024</span><h3>Mecexis Studio <span class="m">· UX Designer &amp; Engineer</span><span class="loc">Barcelona – Cardedeu</span></h3></div>
                 <p class="place">Barcelona – Cardedeu</p>
+                <div class="chips"><span>Business strategy</span><span>Design systems</span><span>Interfaces</span><span>Front-end</span><span>Testing</span></div>
                 <ul>
                     <li>Developing business strategies for startup clients</li>
                     <li>Crafting design systems and interfaces</li>
@@ -138,8 +155,9 @@ li b { font-weight: 500; color: var(--ink); }
                 </ul>
             </div>
             <div class="job">
-                <div class="jobHead"><h3>Ironhack <span class="m">· Teacher Assistant UX/UI Designer</span></h3><span class="date">Oct 2022 – Feb 2023</span></div>
+                <div class="jobHead"><span class="date">Oct 2022 – Feb 2023</span><h3>Ironhack <span class="m">· Teacher Assistant UX/UI Designer</span><span class="loc">Barcelona</span></h3></div>
                 <p class="place">Barcelona</p>
+                <div class="chips"><span>Mentoring</span><span>Design critiques</span><span>Team dynamics</span></div>
                 <ul>
                     <li>Reinforced and guided students</li>
                     <li>Organized group dynamics and managed teams (design critiques)</li>
@@ -147,8 +165,9 @@ li b { font-weight: 500; color: var(--ink); }
                 </ul>
             </div>
             <div class="job">
-                <div class="jobHead"><h3>Kantar Worldpanel <span class="m">· Client Service Intern</span></h3><span class="date">Dec 2019 – May 2020</span></div>
+                <div class="jobHead"><span class="date">Dec 2019 – May 2020</span><h3>Kantar Worldpanel <span class="m">· Client Service Intern</span><span class="loc">Barcelona</span></h3></div>
                 <p class="place">Barcelona</p>
+                <div class="chips"><span>Data analysis</span><span>FMCG</span><span>Research</span><span>Client reporting</span></div>
                 <ul>
                     <li>Data panel extraction and analysis within the FMCG market</li>
                     <li>Customized research studies, reports and client presentations</li>
@@ -162,8 +181,7 @@ li b { font-weight: 500; color: var(--ink); }
         <ul class="edu">
             <li><span><span class="t">Idep Barcelona</span> <span class="s">· Graphic Design</span></span><span class="date">Feb 2024</span></li>
             <li><span><span class="t">Button School</span> <span class="s">· Design System Program</span></span><span class="date">Apr 2023</span></li>
-            <li><span><span class="t">Ironhack</span> <span class="s">· Front-end Bootcamp</span></span><span class="date">Sep – Oct 2022</span></li>
-            <li><span><span class="t">Ironhack</span> <span class="s">· UX/UI Design Bootcamp</span></span><span class="date">Apr – Jun 2022</span></li>
+            <li><span><span class="t">Ironhack</span> <span class="s">· UX/UI Design Bootcamp &amp; Front-end Bootcamp</span></span><span class="date">Apr – Oct 2022</span></li>
             <li><span><span class="t">UAB</span> <span class="s">· Master in Neuromarketing: applied research in business</span></span><span class="date">2019 – 2020</span></li>
             <li><span><span class="t">Eserp</span> <span class="s">· Degree in Advertising, Marketing and PR · Erasmus, The Hague (2018)</span></span><span class="date">2015 – 2019</span></li>
             <li><span><span class="t">Escola PROA</span> <span class="s">· Batxillerat Artístic</span></span><span class="date">2013 – 2015</span></li>
@@ -183,11 +201,6 @@ li b { font-weight: 500; color: var(--ink); }
             <h4>Build</h4>
             <p>HTML · CSS · Pug · Sass<br>AI-assisted development <span style="white-space:nowrap">(Claude Code)</span><br>3D product viewers · Git</p>
         </div>
-    </div>
-
-    <div class="foot">
-        <a class="talk" href="mailto:sundayclaudia@gmail.com">Let's talk ↗</a>
-        <span class="contact">sundayclaudia@gmail.com · +34 652 580 403</span>
     </div>
 </main>
 </body>
