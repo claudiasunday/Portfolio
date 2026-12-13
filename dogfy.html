@@ -5,6 +5,10 @@
     <meta name="google" content="notranslate">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="nav2.css">
     <link rel="icon" href="favicon.png" type="image/png">
     <title>Dogfy Diet — Case study | Claudia Domingo Ruiz</title>
     <meta name="description" content="Redesigning cancellation as a retention conversation — Dogfy Diet case study by Claudia Domingo Ruiz.">
@@ -16,12 +20,15 @@
       gtag('js', new Date());
       gtag('config', 'G-ZMJE6FHS1Z');
     </script>
+    <style>
+        .closingThanks { text-align: center; font-size: clamp(32px, 4vw, 56px); font-weight: 700; letter-spacing: -0.03em; margin: 32px 0 0; color: var(--ink); }
+    </style>
 </head>
 <body>
-    <nav class="navbar" id="siteNav">
+    <nav class="navbar nav2" id="siteNav">
         <div class="navInner">
             <div class="navLogoClau">
-                <a href="index.html"><img src="avatar-nav.jpg" alt="Claudia Domingo Ruiz" class="avatar"></a>
+                <a href="index.html" class="h2Brand" aria-label="Claudia Sunday — Home"><img src="LOGO.svg" alt="" class="h2BrandMark"><span class="h2BrandName">Claudia Sunday</span></a>
             </div>
             <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
                 <span></span><span></span><span></span>
@@ -29,16 +36,16 @@
             <div class="navActions" id="navActions">
                 <ul>
                     <li>
-                        <a href="index.html#projects" data-i18n="navWork">Work</a>
+                        <a href="index.html#work" data-i18n="navWork">Work</a>
                     </li>
-                    <li><a href="about.html" data-i18n="navAbout">About me</a></li>
+                    <li><a href="about.html" data-i18n="navAboutShort">About</a></li>
                 </ul>
                 <div class="langToggle" role="group" aria-label="Language">
                     <button type="button" data-setlang="en"><span class="langFull" data-i18n="langNameEn">English</span><span class="langShort">EN</span></button>
                     <button type="button" data-setlang="es"><span class="langFull" data-i18n="langNameEs">Spanish</span><span class="langShort">ES</span></button>
                     <button type="button" data-setlang="ca"><span class="langFull" data-i18n="langNameCa">Catalan</span><span class="langShort">CAT</span></button>
                 </div>
-                <a href="mailto:sundayclaudia@gmail.com" class="btn-pill nav-cta" data-i18n="navContact">Contact me</a>
+                <a href="mailto:sundayclaudia@gmail.com" class="btn-pill nav-cta" data-i18n="navWriteMe">Write me</a>
             </div>
         </div>
     </nav>
@@ -101,8 +108,38 @@
     </section>
 
     <section class="ceramics" style="border-top:1px solid var(--line);">
-        <img class="ctxVisualDesktop" src="dogfy-context-visual-desktop-en.png" data-i18n-img="ctxVisualDesktopImg" alt="Before cancelling, we ask what's happening — cancellation flow entry point">
-        <img class="ctxVisualMobile" src="dogfy-context-visual-mobile-en.png" data-i18n-img="ctxVisualMobileImg" alt="Before cancelling, we ask what's happening — cancellation flow entry point">
+        <h2 data-i18n="videoHeading">See it live</h2>
+        <p class="sub" style="margin-top:8px;" data-i18n="videoSub">The shipped pause flow, in Dogfy Diet's own help video (in Spanish).</p>
+        <div class="videoEmbed">
+            <a class="videoFacade" id="dogfyVideo" href="https://www.youtube.com/watch?v=Q_qn4_hwbGk" role="button" aria-label="Play video: Dogfy Diet — Cómo pausar tu cuenta">
+                <img src="https://i.ytimg.com/vi/Q_qn4_hwbGk/hqdefault.jpg" alt="" loading="lazy">
+                <span class="videoPlay" aria-hidden="true"></span>
+            </a>
+        </div>
+        <script>
+            (function () {
+                var a = document.getElementById('dogfyVideo');
+                var id = 'Q_qn4_hwbGk';
+                function load(withSound) {
+                    if (!a.isConnected) return;
+                    var f = document.createElement('iframe');
+                    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&loop=1&playlist=' + id + (withSound ? '' : '&mute=1');
+                    f.title = 'Dogfy Diet — Cómo pausar tu cuenta';
+                    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                    f.referrerPolicy = 'strict-origin-when-cross-origin';
+                    f.allowFullscreen = true;
+                    a.replaceWith(f);
+                }
+                a.addEventListener('click', function (e) { e.preventDefault(); load(true); });
+                /* Reproducció automàtica (sense so) quan el vídeo entra a la pantalla */
+                if ('IntersectionObserver' in window) {
+                    var io = new IntersectionObserver(function (entries) {
+                        if (entries[0].isIntersecting) { io.disconnect(); load(false); }
+                    }, { threshold: 0.5 });
+                    io.observe(a);
+                }
+            })();
+        </script>
     </section>
 
     <section class="ceramics" style="border-top:1px solid var(--line);">
@@ -166,41 +203,6 @@
     </section>
 
     <section class="ceramics" style="border-top:1px solid var(--line);">
-        <h2 data-i18n="videoHeading">See it live</h2>
-        <p class="sub" style="margin-top:8px;" data-i18n="videoSub">The shipped pause flow, in Dogfy Diet's own help video (in Spanish).</p>
-        <div class="videoEmbed">
-            <a class="videoFacade" id="dogfyVideo" href="https://www.youtube.com/watch?v=Q_qn4_hwbGk" role="button" aria-label="Play video: Dogfy Diet — Cómo pausar tu cuenta">
-                <img src="https://i.ytimg.com/vi/Q_qn4_hwbGk/hqdefault.jpg" alt="" loading="lazy">
-                <span class="videoPlay" aria-hidden="true"></span>
-            </a>
-        </div>
-        <script>
-            (function () {
-                var a = document.getElementById('dogfyVideo');
-                var id = 'Q_qn4_hwbGk';
-                function load(withSound) {
-                    if (!a.isConnected) return;
-                    var f = document.createElement('iframe');
-                    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&loop=1&playlist=' + id + (withSound ? '' : '&mute=1');
-                    f.title = 'Dogfy Diet — Cómo pausar tu cuenta';
-                    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-                    f.referrerPolicy = 'strict-origin-when-cross-origin';
-                    f.allowFullscreen = true;
-                    a.replaceWith(f);
-                }
-                a.addEventListener('click', function (e) { e.preventDefault(); load(true); });
-                /* Reproducció automàtica (sense so) quan el vídeo entra a la pantalla */
-                if ('IntersectionObserver' in window) {
-                    var io = new IntersectionObserver(function (entries) {
-                        if (entries[0].isIntersecting) { io.disconnect(); load(false); }
-                    }, { threshold: 0.5 });
-                    io.observe(a);
-                }
-            })();
-        </script>
-    </section>
-
-    <section class="ceramics" style="border-top:1px solid var(--line);">
         <h2 data-i18n="tradeoffHeading">Retention without friction</h2>
         <div class="insightBox">
             <p class="scrollReveal" style="font-size:clamp(18px, 2vw + 10.5px, 28px); line-height:1.3; font-weight:400; " data-i18n="tradeoffP1">We deliberately didn't try to retain every customer.</p>
@@ -226,6 +228,13 @@
             </div>
         </div>
         <p class="sub" style="margin-top:16px;" data-i18n="outcomeNote">Directional estimate based on published benchmarks for personalized cancellation flows (10–39% churn reduction — ProsperStack, 2026). Dogfy Diet's own figures are confidential and pending internal validation.</p>
+    </section>
+
+    <!-- Closing -->
+    <section class="ceramics closingSection" style="border-top:1px solid var(--line);">
+        <img class="ctxVisualDesktop" src="dogfy-context-visual-desktop-en.png" data-i18n-img="ctxVisualDesktopImg" alt="Before cancelling, we ask what's happening — cancellation flow entry point">
+        <img class="ctxVisualMobile" src="dogfy-context-visual-mobile-en.png" data-i18n-img="ctxVisualMobileImg" alt="Before cancelling, we ask what's happening — cancellation flow entry point">
+        <p class="closingThanks" data-i18n="closingThanks">Thanks</p>
     </section>
 
     <section class="ceramics" style="border-top:1px solid var(--line);">
@@ -263,7 +272,7 @@
         <a href="mailto:sundayclaudia@gmail.com">sundayclaudia@gmail.com</a>
     </footer>
 
-    <script src="i18n.js"></script>
+    <script src="i18n.js?v=2"></script>
     <script src="reveal.js"></script>
     <script>
         (function () {
@@ -307,6 +316,7 @@
                     goalHeading: "Goal",
                     goalBody: "Improve the pause KPI — cut avoidable drop-off without limiting customer autonomy.",
                     ctxVisualDesktopImg: "dogfy-context-visual-desktop-en.png",
+                    closingThanks: "Thanks",
                     ctxVisualMobileImg: "dogfy-context-visual-mobile-en.png",
                     beforeHeading: "Before", afterHeading: "After",
                     videoHeading: "See it live", videoSub: "The shipped pause flow, in Dogfy Diet's own help video (in Spanish).",
@@ -351,6 +361,7 @@
                     goalHeading: "Objetivo",
                     goalBody: "Mejorar el KPI de pausas: reducir bajas evitables sin restar autonomía al cliente.",
                     ctxVisualDesktopImg: "dogfy-context-visual-desktop-es.png",
+                    closingThanks: "Gracias",
                     ctxVisualMobileImg: "dogfy-context-visual-mobile-es.png",
                     beforeHeading: "Antes", afterHeading: "Después",
                     videoHeading: "Míralo en acción", videoSub: "El flujo de pausa en producción, en el vídeo de ayuda de Dogfy Diet.",
@@ -395,6 +406,7 @@
                     goalHeading: "Objectiu",
                     goalBody: "Millorar el KPI de pauses: reduir baixes evitables sense reduir l'autonomia del client.",
                     ctxVisualDesktopImg: "dogfy-context-visual-desktop-es.png",
+                    closingThanks: "Gràcies",
                     ctxVisualMobileImg: "dogfy-context-visual-mobile-es.png",
                     beforeHeading: "Abans", afterHeading: "Després",
                     videoHeading: "Mira-ho en acció", videoSub: "El flux de pausa en producció, al vídeo d'ajuda de Dogfy Diet.",

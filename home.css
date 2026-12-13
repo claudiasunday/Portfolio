@@ -82,7 +82,7 @@ body.home2 .h2Hero { padding-top: 16px; }
 /* ABOUT */
 body.home2 .h2About { padding-top: 64px; }
 .h2Statement {
-    font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-family: "Inter Tight", Inter, sans-serif; font-weight: 700;
     font-size: clamp(40px, 5.4vw, 78px); line-height: 1.08; letter-spacing: -0.04em; color: var(--h2-ink);
 }
 .h2Statement .muted { color: var(--h2-grey); }
