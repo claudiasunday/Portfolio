@@ -74,6 +74,7 @@ body.home2 .h2Hero { padding-top: 16px; }
 }
 /* "Work in progress" chip: subtle tint so it doesn't blend with light covers */
 .h2Chip[data-i18n="wipLabel"] {
+    color: var(--h2-muted);
     background: rgba(240, 240, 236, 0.82);
     border: 1px solid rgba(10, 10, 10, 0.08);
     -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
