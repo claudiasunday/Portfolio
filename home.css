@@ -185,8 +185,11 @@ body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
 .h2Talk:hover { opacity: .7; }
 /* arrow after "Let's talk" (CSS so the language switch doesn't remove it) */
 .h2Talk::after {
-    content: "\2197"; display: inline-block; margin-left: 0.12em;
-    font-family: Inter, sans-serif; font-weight: 300; transition: transform .25s ease;
+    content: ""; display: inline-block; width: 0.42em; height: 0.42em; margin-left: 0.14em;
+    vertical-align: 0.06em; background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='square'%3E%3Cpath d='M5 19L19 5M8 5h11v11'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='square'%3E%3Cpath d='M5 19L19 5M8 5h11v11'/%3E%3C/svg%3E") center / contain no-repeat;
+    transition: transform .25s ease;
 }
 .h2Talk:hover::after { transform: translate(0.06em, -0.06em); }
 .h2FooterRow {
