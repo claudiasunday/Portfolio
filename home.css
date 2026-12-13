@@ -183,6 +183,12 @@ body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
     transition: opacity .2s;
 }
 .h2Talk:hover { opacity: .7; }
+/* arrow after "Let's talk" (CSS so the language switch doesn't remove it) */
+.h2Talk::after {
+    content: "\2197"; display: inline-block; margin-left: 0.12em;
+    font-family: Inter, sans-serif; font-weight: 300; transition: transform .25s ease;
+}
+.h2Talk:hover::after { transform: translate(0.06em, -0.06em); }
 .h2FooterRow {
     margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--h2-line);
     display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: var(--h2-muted);
