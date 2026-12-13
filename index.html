@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="home.css?v=15">
+    <link rel="stylesheet" href="home.css?v=16">
     <link rel="stylesheet" href="footer2.css">
     <link rel="icon" href="favicon.png" type="image/png">
     <title>Claudia Domingo Ruiz — Product Designer, UX/UI</title>
@@ -63,17 +63,17 @@
 
     <section class="h2About" id="about">
         <p class="h2Label" data-i18n="aboutLabel">About me</p>
-        <h1 class="h2Statement">
+        <h1 class="h2Statement" data-teleprompt>
             <span class="muted" data-i18n="heroGreeting">Hi! I'm</span> Claudia Domingo<span class="muted">, aka</span> <span class="keepTogether">Sunday <img src="LOGO.svg" alt="" class="icon-img"><span class="muted">,</span></span>
             product <span class="keepTogether">designer <img src="persona.svg" alt="" class="icon-img"></span>
             <span class="keepTogether"><span class="muted" data-i18n="heroFindMe">located in</span> BCN <img src="barcelona.svg" alt="" class="icon-img"></span>
         </h1>
-        <p class="h2Tagline"><span data-i18n="heroTagline">I design digital products where user needs, business goals and technology meet.</span> <span class="dotsep">UX/UI · Product Design · Design Systems · Research</span></p>
+        <p class="h2Tagline" data-teleprompt><span data-i18n="heroTagline">I design digital products where user needs, business goals and technology meet.</span> <span class="dotsep">UX/UI · Product Design · Design Systems · Research</span></p>
         <div class="h2Ctas">
             <a href="#work" class="h2Btn" data-i18n="ctaWork">View my work</a>
             <a href="about.html" class="h2Btn h2BtnOutline" data-i18n="ctaCV">View CV</a>
         </div>
-        <dl class="h2Facts">
+        <dl class="h2Facts" data-teleprompt>
             <div><dt data-i18n="factBasedLabel">Based in</dt><dd>Barcelona <span class="h2FactNote" data-i18n="factRemote">· Open to remote work</span></dd></div>
             <div><dt data-i18n="factRoleLabel">Latest role</dt><dd data-i18n="factRole">Product designer at Dogfy Diet</dd></div>
             <div><dt data-i18n="factFocusLabel">Focus</dt><dd>UX/UI · Design Systems · Research</dd></div>
@@ -85,7 +85,7 @@
         <div class="h2WorkHead">
             <div>
                 <p class="h2Label" data-i18n="workLabel">Work</p>
-                <h2 class="h2Title" data-i18n="workHeading">Products I've shaped, from research to release.</h2>
+                <h2 class="h2Title" data-teleprompt><span data-i18n="workHeading">Products I've shaped, from research to release.</span></h2>
             </div>
             <div class="h2Arrows">
                 <button type="button" class="h2Arrow" id="railPrev" aria-label="Previous">&larr;</button>
@@ -131,12 +131,12 @@
 
     <section class="h2How">
         <p class="h2Label" data-i18n="howLabel">How I work with AI</p>
-        <div class="h2HowGrid">
+        <div class="h2HowGrid" data-teleprompt>
             <div class="h2HowCard">
                 <span class="h2HowNum">01</span>
                 <div><h3 data-i18n="how1Title">Questions first</h3><p data-i18n="how1Desc">AI speeds up research synthesis, but understanding the problem and empathising with users stays human.</p></div>
             </div>
-            <div class="h2HowCard">
+            <div class="h2HowCard h2HowBeige">
                 <span class="h2HowNum">02</span>
                 <div><h3 data-i18n="how2Title">Systems second</h3><p data-i18n="how2Desc">Impact, needs, constraints and our product's patterns, defined so AI builds inside the system, not around it.</p></div>
             </div>
@@ -174,15 +174,15 @@
     </section>
 
     <section class="ceramics" id="ceramicsSection">
-        <h2><span data-i18n="oooHeading">What I'm doing when I'm out of office</span> <span class="emoji">🌴</span></h2>
-        <p class="sub" data-i18n="oooSub">Hey, if you are still here, maybe you still have interest to get to know a little bit more about me, here's something personal I like to share.</p>
+        <h2 data-teleprompt><span data-i18n="oooHeading">What I'm doing when I'm out of office</span> <span class="emoji">🌴</span></h2>
+        <p class="sub" data-teleprompt><span data-i18n="oooSub">Hey, if you are still here, maybe you still have interest to get to know a little bit more about me, here's something personal I like to share.</span></p>
         <div class="ceramicsGrid" id="ceramicsGrid">
             <img src="ceramics-vases.jpg" alt="Close-up of a handmade glazed ceramic vase with two handles" class="cgLeft">
             <div class="cgRightCol">
                 <img src="ceramics-logo.png" alt="Sunday Ceramics logo" class="cgRight" id="cgRight">
                 <div class="cgText" id="cgText">
                     <h3 class="pixelsTitle" data-i18n="pixelsTitle">From pixels to pottery</h3>
-                    <p data-i18n="pixelsDesc">As a UX/UI designer by trade, I'm passionate about blending form, function, and beauty. This ceramics project is an extension of my creative process — a hands-on exploration of materiality, design, and human connection. It reflects my love for research, my curiosity about tactile experiences, and my drive to craft meaningful, expressive work.</p>
+                    <p data-teleprompt><span data-i18n="pixelsDesc">As a UX/UI designer by trade, I'm passionate about blending form, function, and beauty. This ceramics project is an extension of my creative process — a hands-on exploration of materiality, design, and human connection. It reflects my love for research, my curiosity about tactile experiences, and my drive to craft meaningful, expressive work.</span></p>
                     <a href="https://www.instagram.com/sun_____house/" target="_blank" rel="noopener" class="btn-outline" style="margin-top:16px;">Instagram &rarr;</a>
                 </div>
             </div>
@@ -284,6 +284,8 @@
     <script src="i18n.js?v=3"></script>
     <script src="reveal.js"></script>
     <script src="hero-parallax.js"></script>
+    <script src="work-rail-scroll.js"></script>
+    <script src="teleprompter.js"></script>
     <script>
         (function () {
             var nav = document.getElementById('siteNav');
@@ -320,8 +322,9 @@
             var railNext = document.getElementById('railNext');
             if (rail && railPrev && railNext) {
                 function railStep() { var c = rail.querySelector('.h2Card'); return c ? c.getBoundingClientRect().width + 16 : 400; }
-                railPrev.addEventListener('click', function () { rail.scrollBy({ left: -railStep(), behavior: 'smooth' }); });
-                railNext.addEventListener('click', function () { rail.scrollBy({ left: railStep(), behavior: 'smooth' }); });
+                function railGo(dx) { if (window.workRailGo) window.workRailGo(dx); else rail.scrollBy({ left: dx, behavior: 'smooth' }); }
+                railPrev.addEventListener('click', function () { railGo(-railStep()); });
+                railNext.addEventListener('click', function () { railGo(railStep()); });
             }
 
             var cgRight = document.getElementById('cgRight');
@@ -336,10 +339,8 @@
                             cgTimer = setTimeout(function () {
                                 cgRight.classList.add('shrink');
                                 cgText.classList.add('visible');
+                                observer.disconnect(); // once shown, the text stays
                             }, 450);
-                        } else {
-                            cgRight.classList.remove('shrink');
-                            cgText.classList.remove('visible');
                         }
                     });
                 }, { threshold: 0.45 });
