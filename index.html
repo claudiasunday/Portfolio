@@ -33,7 +33,7 @@
     <nav class="navbar" id="siteNav">
         <div class="navInner">
             <div class="navLogoClau">
-                <a href="#work"><img src="avatar-nav.jpg" alt="Claudia Domingo Ruiz" class="avatar"></a>
+                <a href="#about" class="h2Brand" aria-label="Claudia Sunday — About"><img src="LOGO.svg" alt="" class="h2BrandMark"><span class="h2BrandName">Claudia Sunday</span></a>
             </div>
             <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
                     <span></span><span></span><span></span>
@@ -63,7 +63,7 @@
     <section class="h2About" id="about">
         <p class="h2Label" data-i18n="aboutLabel">About me</p>
         <h1 class="h2Statement">
-            <span class="muted" data-i18n="heroGreeting">Hi! I'm</span> Claudia <span class="keepTogether">Sunday <img src="LOGO.svg" alt="" class="icon-img"></span>
+            <span class="muted" data-i18n="heroGreeting">Hi! I'm</span> Claudia Domingo<span class="muted">, aka</span> <span class="keepTogether">Sunday <img src="LOGO.svg" alt="" class="icon-img"><span class="muted">,</span></span>
             product <span class="keepTogether">designer <img src="persona.svg" alt="" class="icon-img"></span>
             <span class="keepTogether"><span class="muted" data-i18n="heroFindMe">located in</span> BCN <img src="barcelona.svg" alt="" class="icon-img"></span>
         </h1>
@@ -93,13 +93,11 @@
             </div>
         </div>
         <div class="h2Rail" id="workRail">
-            <!-- Rebranding Dogfy Diet: grey placeholder until the cover image is ready.
-                 To add it: put an <img src="..." alt="Rebranding Dogfy Diet" loading="lazy"> inside .h2CardMedia,
-                 and turn this <div> into <a href="..."> when the case page exists. -->
+            <!-- Rebranding Dogfy Diet: work in progress. Turn this <div> into <a href="..."> when the case page exists. -->
             <div class="h2Card h2CardStatic">
-                <span class="h2CardMedia h2Placeholder" style="background:#E4E4E0"><span class="h2Chip" data-i18n="wipLabel">Work in progress</span></span>
+                <span class="h2CardMedia" style="background:#E9A08A"><img src="rebranding-dogfy-cover.png" alt="Rebranding Dogfy Diet project" loading="lazy"><span class="h2Chip" data-i18n="wipLabel">Work in progress</span></span>
                 <span class="h2CardName">Rebranding Dogfy Diet</span>
-                <span class="h2CardTag">Design System · Website · App</span>
+                <span class="h2CardTag">Design System · Website · App · AI · Vibe coding</span>
             </div>
             <a class="h2Card" href="9grup.html" data-track="card_click" data-project="9grup" data-location="rail">
                 <span class="h2CardMedia" style="background:#E3ECF8"><img src="Card1.png" alt="9Grup SaaS project" loading="lazy"></span>
@@ -132,19 +130,19 @@
     </section>
 
     <section class="h2How">
-        <p class="h2Label" data-i18n="howLabel">How I work</p>
+        <p class="h2Label" data-i18n="howLabel">How I work with AI</p>
         <div class="h2HowGrid">
             <div class="h2HowCard">
                 <span class="h2HowNum">01</span>
-                <div><h3 data-i18n="how1Title">Questions first</h3><p data-i18n="how1Desc">Customer research and A/B tests before pixels.</p></div>
+                <div><h3 data-i18n="how1Title">Questions first</h3><p data-i18n="how1Desc">AI speeds up research synthesis, but understanding the problem and empathising with users stays human.</p></div>
             </div>
             <div class="h2HowCard">
                 <span class="h2HowNum">02</span>
-                <div><h3 data-i18n="how2Title">Systems second</h3><p data-i18n="how2Desc">Design systems that keep design and front-end in sync.</p></div>
+                <div><h3 data-i18n="how2Title">Systems second</h3><p data-i18n="how2Desc">Impact, needs, constraints and our product's patterns, defined so AI builds inside the system, not around it.</p></div>
             </div>
             <div class="h2HowCard h2HowDark">
                 <span class="h2HowNum">03</span>
-                <div><h3 data-i18n="how3Title">Automation third</h3><p data-i18n="how3Desc">Once it works, make it scale — for users and for the team.</p></div>
+                <div><h3 data-i18n="how3Title">Automation third</h3><p data-i18n="how3Desc">Vibe coding and AI agents turn ideas into working prototypes in hours, ready to test and scale.</p></div>
             </div>
         </div>
     </section>
@@ -348,9 +346,9 @@
                     navAboutShort: "About", navWriteMe: "Write me", heroLatest: "Latest · Dogfy Diet", aboutLabel: "About me",
                     factBasedLabel: "Based in", factRemote: "· Open to remote work", wipLabel: "Work in progress", factRoleLabel: "Latest role", factRole: "Product designer at Dogfy Diet", factFocusLabel: "Focus", factLangLabel: "Languages", factLang: "English, Spanish, Catalan",
                     workLabel: "Work", workHeading: "Products I've shaped, from research to release.",
-                    howLabel: "How I work", how1Title: "Questions first", how1Desc: "Customer research and A/B tests before pixels.",
-                    how2Title: "Systems second", how2Desc: "Design systems that keep design and front-end in sync.",
-                    how3Title: "Automation third", how3Desc: "Once it works, make it scale — for users and for the team.",
+                    howLabel: "How I work with AI", how1Title: "Questions first", how1Desc: "AI speeds up research synthesis, but understanding the problem and empathising with users stays human.",
+                    how2Title: "Systems second", how2Desc: "Impact, needs, constraints and our product's patterns, defined so AI builds inside the system, not around it.",
+                    how3Title: "Automation third", how3Desc: "Vibe coding and AI agents turn ideas into working prototypes in hours, ready to test and scale.",
                     letsTalk: "Let's talk", footerName: "Claudia Sunday · Product designer",
                     heroGreeting: "Hi! I'm", heroProductDesigner: "product designer",
                     heroAskQuestions: "Questions first, systems second, automation third.", heroFindMe: "located in",
@@ -384,9 +382,9 @@
                     navAboutShort: "Sobre mí", navWriteMe: "Escríbeme", heroLatest: "Lo último · Dogfy Diet", aboutLabel: "Sobre mí",
                     factBasedLabel: "Vivo en", factRemote: "· Abierta a trabajar en remoto", wipLabel: "En proceso", factRoleLabel: "Último rol", factRole: "Product designer en Dogfy Diet", factFocusLabel: "Especialidad", factLangLabel: "Idiomas", factLang: "Inglés, castellano, catalán",
                     workLabel: "Trabajo", workHeading: "Productos que he diseñado, de la investigación al lanzamiento.",
-                    howLabel: "Cómo trabajo", how1Title: "Preguntas primero", how1Desc: "Investigación con clientes y A/B tests antes que píxeles.",
-                    how2Title: "Sistemas después", how2Desc: "Design systems que mantienen diseño y front-end sincronizados.",
-                    how3Title: "Automatización al final", how3Desc: "Cuando funciona, hacer que escale — para los usuarios y para el equipo.",
+                    howLabel: "Cómo trabajo con IA", how1Title: "Preguntas primero", how1Desc: "La IA acelera la síntesis del research, pero entender el problema y empatizar con las personas sigue siendo humano.",
+                    how2Title: "Sistemas después", how2Desc: "Impacto, necesidades, limitaciones y patrones de nuestro producto, definidos para que la IA construya dentro del sistema, no a su alrededor.",
+                    how3Title: "Automatización al final", how3Desc: "Vibe coding y agentes de IA convierten ideas en prototipos funcionales en horas, listos para testear y escalar.",
                     letsTalk: "Hablemos", footerName: "Claudia Sunday · Product designer",
                     heroGreeting: "¡Hola! Soy", heroProductDesigner: "product designer",
                     heroAskQuestions: "Preguntas primero, sistemas después, automatización al final.", heroFindMe: "en",
@@ -420,9 +418,9 @@
                     navAboutShort: "Sobre mi", navWriteMe: "Escriu-me", heroLatest: "El més recent · Dogfy Diet", aboutLabel: "Sobre mi",
                     factBasedLabel: "Visc a", factRemote: "· Oberta a treballar en remot", wipLabel: "En procés", factRoleLabel: "Últim rol", factRole: "Product designer a Dogfy Diet", factFocusLabel: "Especialitat", factLangLabel: "Idiomes", factLang: "Anglès, castellà, català",
                     workLabel: "Feina", workHeading: "Productes que he dissenyat, de la recerca al llançament.",
-                    howLabel: "Com treballo", how1Title: "Preguntes primer", how1Desc: "Recerca amb clients i A/B tests abans que píxels.",
-                    how2Title: "Sistemes després", how2Desc: "Design systems que mantenen disseny i front-end sincronitzats.",
-                    how3Title: "Automatització al final", how3Desc: "Quan funciona, fer que escali — per als usuaris i per a l'equip.",
+                    howLabel: "Com treballo amb IA", how1Title: "Preguntes primer", how1Desc: "La IA accelera la síntesi del research, però entendre el problema i empatitzar amb les persones continua sent humà.",
+                    how2Title: "Sistemes després", how2Desc: "Impacte, necessitats, limitacions i patrons del nostre producte, definits perquè la IA construeixi dins del sistema, no al seu voltant.",
+                    how3Title: "Automatització al final", how3Desc: "Vibe coding i agents d'IA converteixen idees en prototips funcionals en hores, a punt per testejar i escalar.",
                     letsTalk: "Parlem", footerName: "Claudia Sunday · Product designer",
                     heroGreeting: "Hola! Sóc", heroProductDesigner: "product designer",
                     heroAskQuestions: "Preguntes primer, sistemes després, automatització al final.", heroFindMe: "a",
