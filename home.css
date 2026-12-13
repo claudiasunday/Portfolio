@@ -49,7 +49,7 @@ body.home2 .nav-cta {
 /* HERO — latest case study */
 body.home2 .h2Hero { padding-top: 48px; }
 .h2HeroMedia {
-    display: block; position: relative; height: 560px;
+    display: block; position: relative; aspect-ratio: 1705 / 919; /* the image's own ratio: nothing cropped */
     border-radius: 28px; overflow: hidden; background: #E9E9E4;
 }
 .h2HeroMedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
@@ -122,12 +122,9 @@ body.home2 .h2Work { max-width: none; padding: 140px 0 0; }
     flex: 0 0 580px; max-width: 82vw; scroll-snap-align: start;
     display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--h2-ink);
 }
-.h2CardMedia { display: block; height: 440px; border-radius: 24px; overflow: hidden; margin-bottom: 8px; }
+.h2CardMedia { display: block; aspect-ratio: 865 / 470; /* same ratio as the project covers */ border-radius: 24px; overflow: hidden; margin-bottom: 8px; }
 .h2CardMedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
-.h2Contain img { object-fit: contain; }
-/* portrait card: width follows the image's own ratio so the whole picture shows */
-.h2CardPortrait { flex: 0 0 auto; }
-.h2CardPortrait .h2CardMedia { width: auto; align-self: flex-start; }
+.h2Contain img { object-fit: contain; padding: 24px 0; box-sizing: border-box; }
 .h2Card:hover .h2CardMedia img { transform: scale(1.03); }
 .h2CardName { font-size: 17px; font-weight: 500; }
 .h2CardTag { font-size: 14px; color: var(--h2-muted); }
@@ -182,14 +179,14 @@ body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
 @media (max-width: 720px) {
     body.home2 section, body.home2 .h2Hero, body.home2 .h2Footer { padding-left: 20px; padding-right: 20px; }
     body.home2 .h2Hero { padding-top: 16px; }
-    .h2HeroMedia { height: 300px; border-radius: 20px; }
+    .h2HeroMedia { border-radius: 20px; }
     body.home2 .h2About { padding-top: 64px; }
     .h2Facts { margin-top: 48px; gap: 20px; }
     body.home2 .h2Work, body.home2 .h2How { padding-top: 88px; }
     .h2WorkHead { padding: 0 20px; }
     .h2Arrows { display: none; }
     .h2Rail { padding: 0 20px 8px; scroll-padding-left: 20px; margin-top: 28px; }
-    .h2CardMedia { height: 360px; border-radius: 20px; }
+    .h2CardMedia { border-radius: 20px; }
     body.home2 #ceramicsSection { padding-top: 88px; }
     body.home2 .h2Footer { padding-top: 104px; padding-bottom: 40px; }
 }
