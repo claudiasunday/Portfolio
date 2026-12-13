@@ -6,6 +6,10 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
     <link rel="icon" href="favicon.png" type="image/png">
     <title>Claudia Domingo Ruiz — Product Designer, UX/UI</title>
     <meta name="description" content="Product Designer (UX/UI) based in Barcelona. Case studies across healthcare, video games, eLearning, risk assessment and FMCG, with a focus on early-stage product design and design systems.">
@@ -25,95 +29,108 @@
       gtag('config', 'G-ZMJE6FHS1Z');
     </script>
 </head>
-<body>
+<body class="home2">
     <nav class="navbar" id="siteNav">
         <div class="navInner">
             <div class="navLogoClau">
-                <a href="#projects"><img src="avatar-nav.jpg" alt="Claudia Domingo Ruiz" class="avatar"></a>
+                <a href="#work"><img src="avatar-nav.jpg" alt="Claudia Domingo Ruiz" class="avatar"></a>
             </div>
             <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
                     <span></span><span></span><span></span>
                 </button>
                 <div class="navActions" id="navActions">
                 <ul>
-                    <li>
-                        <a href="#projects" data-i18n="navWork">Work</a>
-                    </li>
-                    <li><a href="about.html" data-i18n="navAbout">About me</a></li>
+                    <li><a href="#work" data-i18n="navWork">Work</a></li>
+                    <li><a href="#about" data-i18n="navAboutShort">About</a></li>
                 </ul>
                 <div class="langToggle" role="group" aria-label="Language">
                     <button type="button" data-setlang="en"><span class="langFull" data-i18n="langNameEn">English</span><span class="langShort">EN</span></button>
                     <button type="button" data-setlang="es"><span class="langFull" data-i18n="langNameEs">Spanish</span><span class="langShort">ES</span></button>
                     <button type="button" data-setlang="ca"><span class="langFull" data-i18n="langNameCa">Catalan</span><span class="langShort">CAT</span></button>
                 </div>
-                <a href="mailto:sundayclaudia@gmail.com" class="btn-pill nav-cta" data-i18n="navContact">Contact me</a>
+                <a href="#contact" class="btn-pill nav-cta" data-i18n="navWriteMe">Write me</a>
             </div>
         </div>
     </nav>
 
-    <section class="hero">
-        <h1>
-            <span class="muted" data-i18n="heroGreeting">Hi! I'm</span> <strong>Claudia <span class="keepTogether">Sunday <img src="LOGO.svg" alt="" class="icon-img"></span></strong>
-            <strong>product <span class="keepTogether">designer <img src="persona.svg" alt="" class="icon-img"></span></strong>
-            <span class="keepTogether"><span class="muted" data-i18n="heroFindMe">located in</span> <strong>BCN</strong> <img src="barcelona.svg" alt="" class="icon-img"></span>
-        </h1>
-
-        <p class="heroFindMe">
-            <span class="muted" data-i18n="heroAskQuestions">Questions first, systems second, automation third.</span>
-        </p>
-
-        <p class="heroTagline"><span data-i18n="heroTagline">I design digital products where user needs, business goals and technology meet.</span> <span class="dotsep">UX/UI · Product Design · Design Systems · Research</span></p>
-
-        <div class="heroCtas">
-            <a href="#projects" class="btn-pill" data-i18n="ctaWork">View my work</a>
-            <a href="about.html" class="btn-outline" data-i18n="ctaCV">View CV</a>
-        </div>
-    </section>
-
-    <section class="homeBioCols">
-        <div class="bioCol">
-            <p data-i18n="bio1"><strong>My latest experience at Dogfy Diet highlights my versatility:</strong> I've designed both customer-facing products (the mobile App and client area) and internal business tools (the sales team CRM). My approach combines data-driven decisions via A/B testing with technical rigor — maintaining robust Design Systems and collaborating closely with IT and Marketing to ensure flawless product implementation.</p>
-        </div>
-        <div class="bioCol">
-            <p data-i18n="bio2">I have a strong aptitude for early-stage product design, where I thoughtfully apply customer research to craft impactful MVPs. I've also collaborated with front-end teams, particularly in developing Design Systems, bridging user needs with developer efficiency — always turning challenges into actionable, user-centered solutions.</p>
-        </div>
-    </section>
-
-    <section id="projects" class="projects">
-        <div class="projectsHead">
-            <h2 data-i18n="projectsHeading">Featured projects</h2>
-            <a href="#" class="viewAll" data-i18n="viewAll">View all &rsaquo;</a>
-        </div>
-
-        <a class="featuredCase" href="dogfy.html" data-track="card_click" data-project="dogfy" data-location="featured">
+    <header class="h2Hero">
+        <a class="h2HeroMedia" href="dogfy.html" data-track="card_click" data-project="dogfy" data-location="hero">
             <img src="dogfy-cancel-hero.jpg" alt="Dogfy Diet subscription cancellation flow redesign">
-            <div class="featuredCaseText">
-                <h3 data-i18n="dogfyTitle">Dogfy Diet: Redesigning cancellation as a retention conversation</h3>
-                <p data-i18n="dogfyDesc">I turned Dogfy Diet's pause-and-cancel flow into a journey that listens to each customer's real reason — and protects their most sensitive moments.</p>
-                <div class="tags">#Retention #ConversationalUX #ChurnReduction #ProductDesign</div>
-            </div>
+            <span class="h2Chip" data-i18n="heroLatest">Latest · Dogfy Diet</span>
         </a>
+    </header>
 
-        <h3 class="pixelsTitle" data-i18n="selectedProjectsHeading">Selected projects</h3>
-        <div class="projectsGrid">
-            <a class="projectCard" href="9grup.html" data-track="card_click" data-project="9grup" data-location="grid">
-                <img src="Card1.png" alt="9Grup SaaS project">
-                <h3>9Grup SaaS</h3>
-                <p data-i18n="p9grupDesc">Electric distribution company. Creation of a B2B eCommerce for different partners, using a shared database and shared products.</p>
-                <div class="tags">#eCommerce #B2B #Wholesale &amp; Retail trade #Design System #Front-end</div>
+    <section class="h2About" id="about">
+        <p class="h2Label" data-i18n="aboutLabel">About me</p>
+        <h1 class="h2Statement">
+            <span class="muted" data-i18n="heroGreeting">Hi! I'm</span> Claudia <span class="keepTogether">Sunday <img src="LOGO.svg" alt="" class="icon-img"></span>
+            product <span class="keepTogether">designer <img src="persona.svg" alt="" class="icon-img"></span>
+            <span class="keepTogether"><span class="muted" data-i18n="heroFindMe">located in</span> BCN <img src="barcelona.svg" alt="" class="icon-img"></span>
+        </h1>
+        <p class="h2Motto" data-i18n="heroAskQuestions">Questions first, systems second, automation third.</p>
+        <p class="h2Tagline"><span data-i18n="heroTagline">I design digital products where user needs, business goals and technology meet.</span> <span class="dotsep">UX/UI · Product Design · Design Systems · Research</span></p>
+        <div class="h2Ctas">
+            <a href="#work" class="h2Btn" data-i18n="ctaWork">View my work</a>
+            <a href="about.html" class="h2Btn h2BtnOutline" data-i18n="ctaCV">View CV</a>
+        </div>
+        <dl class="h2Facts">
+            <div><dt data-i18n="factBasedLabel">Based in</dt><dd>Barcelona</dd></div>
+            <div><dt data-i18n="factRoleLabel">Latest role</dt><dd data-i18n="factRole">Product designer at Dogfy Diet</dd></div>
+            <div><dt data-i18n="factFocusLabel">Focus</dt><dd>UX/UI · Design Systems · Research</dd></div>
+            <div><dt data-i18n="factLangLabel">Languages</dt><dd data-i18n="factLang">English, Spanish, Catalan</dd></div>
+        </dl>
+    </section>
+
+    <section class="h2Work" id="work">
+        <div class="h2WorkHead">
+            <div>
+                <p class="h2Label" data-i18n="workLabel">Work</p>
+                <h2 class="h2Title" data-i18n="workHeading">Products I've shaped, from research to release.</h2>
+            </div>
+            <div class="h2Arrows">
+                <button type="button" class="h2Arrow" id="railPrev" aria-label="Previous">&larr;</button>
+                <button type="button" class="h2Arrow" id="railNext" aria-label="Next">&rarr;</button>
+            </div>
+        </div>
+        <div class="h2Rail" id="workRail">
+            <a class="h2Card" href="9grup.html" data-track="card_click" data-project="9grup" data-location="rail">
+                <span class="h2CardMedia" style="background:#E3ECF8"><img src="9grup-ecommerce-mockup.png" alt="9Grup SaaS project" loading="lazy"></span>
+                <span class="h2CardName">9Grup SaaS</span>
+                <span class="h2CardTag">B2B eCommerce · Design System</span>
             </a>
-            <a class="projectCard" href="chorescore.html" data-track="card_click" data-project="chorescore" data-location="grid">
-                <img src="Card2.png" alt="Chorescore project">
-                <h3>Chorescore</h3>
-                <p data-i18n="pChorescoreDesc">Avoid the awkward talk with your flatmates! Set cleaning habits with your flatmates and make sure everyone is in charge of their own chores.</p>
-                <div class="tags">#Research #Insights #Gamification #Branding #Flatmates</div>
+            <a class="h2Card" href="chorescore.html" data-track="card_click" data-project="chorescore" data-location="rail">
+                <span class="h2CardMedia" style="background:#E6E0FF"><img src="chorescore-hero-mockup.png" alt="Chorescore project" loading="lazy"></span>
+                <span class="h2CardName">Chorescore</span>
+                <span class="h2CardTag">Research · Gamification</span>
             </a>
-            <a class="projectCard" href="glashh.html" data-track="card_click" data-project="glashh" data-location="grid">
-                <img src="Card3.png" alt="Glashh project">
-                <h3>Glashh</h3>
-                <p data-i18n="pGlashhDesc">Experience chess with a twist! Glashh lets you play and bet money or tokens simultaneously, adding thrill to every move.</p>
-                <div class="tags">#Research #Feature Analysis #Branding #Chess&amp;Bet #Iterations</div>
+            <a class="h2Card h2CardPortrait" href="glashh.html" data-track="card_click" data-project="glashh" data-location="rail">
+                <span class="h2CardMedia" style="background:#DDF0E4; aspect-ratio: 960 / 1161"><img src="glashh-hero-mockup.png" alt="Glashh project" loading="lazy"></span>
+                <span class="h2CardName">Glashh</span>
+                <span class="h2CardTag">Branding · Iterations</span>
             </a>
+            <a class="h2Card" href="https://claudiasunday.github.io/ceramica-cenotipia/" target="_blank" rel="noopener">
+                <span class="h2CardMedia" style="background:#E9E9E4"><img src="ceramics-vases.jpg" alt="Cianotipia &amp; Cerámica project" loading="lazy"></span>
+                <span class="h2CardName" data-i18n="cianotipiaTitle">Cianotipia &amp; Cerámica</span>
+                <span class="h2CardTag">Personal · Craft process</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="h2How">
+        <p class="h2Label" data-i18n="howLabel">How I work</p>
+        <div class="h2HowGrid">
+            <div class="h2HowCard">
+                <span class="h2HowNum">01</span>
+                <div><h3 data-i18n="how1Title">Questions first</h3><p data-i18n="how1Desc">Customer research and A/B tests before pixels.</p></div>
+            </div>
+            <div class="h2HowCard">
+                <span class="h2HowNum">02</span>
+                <div><h3 data-i18n="how2Title">Systems second</h3><p data-i18n="how2Desc">Design systems that keep design and front-end in sync.</p></div>
+            </div>
+            <div class="h2HowCard h2HowDark">
+                <span class="h2HowNum">03</span>
+                <div><h3 data-i18n="how3Title">Automation third</h3><p data-i18n="how3Desc">Once it works, make it scale — for users and for the team.</p></div>
+            </div>
         </div>
     </section>
 
@@ -159,7 +176,57 @@
         </div>
     </section>
 
-    <section class="tools">
+    <!-- Bio columns hidden in the redesign (not deleted) — remove style="display:none;" to bring it back -->
+    <section style="display:none;" class="homeBioCols">
+        <div class="bioCol">
+            <p data-i18n="bio1"><strong>My latest experience at Dogfy Diet highlights my versatility:</strong> I've designed both customer-facing products (the mobile App and client area) and internal business tools (the sales team CRM). My approach combines data-driven decisions via A/B testing with technical rigor — maintaining robust Design Systems and collaborating closely with IT and Marketing to ensure flawless product implementation.</p>
+        </div>
+        <div class="bioCol">
+            <p data-i18n="bio2">I have a strong aptitude for early-stage product design, where I thoughtfully apply customer research to craft impactful MVPs. I've also collaborated with front-end teams, particularly in developing Design Systems, bridging user needs with developer efficiency — always turning challenges into actionable, user-centered solutions.</p>
+        </div>
+    </section>
+
+    <!-- Previous projects grid hidden in the redesign (not deleted) — remove style="display:none;" to bring it back -->
+    <section id="projects" class="projects" style="display:none;">
+        <div class="projectsHead">
+            <h2 data-i18n="projectsHeading">Featured projects</h2>
+            <a href="#" class="viewAll" data-i18n="viewAll">View all &rsaquo;</a>
+        </div>
+
+        <a class="featuredCase" href="dogfy.html" data-track="card_click" data-project="dogfy" data-location="featured">
+            <img src="dogfy-cancel-hero.jpg" alt="Dogfy Diet subscription cancellation flow redesign">
+            <div class="featuredCaseText">
+                <h3 data-i18n="dogfyTitle">Dogfy Diet: Redesigning cancellation as a retention conversation</h3>
+                <p data-i18n="dogfyDesc">I turned Dogfy Diet's pause-and-cancel flow into a journey that listens to each customer's real reason — and protects their most sensitive moments.</p>
+                <div class="tags">#Retention #ConversationalUX #ChurnReduction #ProductDesign</div>
+            </div>
+        </a>
+
+        <h3 class="pixelsTitle" data-i18n="selectedProjectsHeading">Selected projects</h3>
+        <div class="projectsGrid">
+            <a class="projectCard" href="9grup.html" data-track="card_click" data-project="9grup" data-location="grid">
+                <img src="Card1.png" alt="9Grup SaaS project">
+                <h3>9Grup SaaS</h3>
+                <p data-i18n="p9grupDesc">Electric distribution company. Creation of a B2B eCommerce for different partners, using a shared database and shared products.</p>
+                <div class="tags">#eCommerce #B2B #Wholesale &amp; Retail trade #Design System #Front-end</div>
+            </a>
+            <a class="projectCard" href="chorescore.html" data-track="card_click" data-project="chorescore" data-location="grid">
+                <img src="Card2.png" alt="Chorescore project">
+                <h3>Chorescore</h3>
+                <p data-i18n="pChorescoreDesc">Avoid the awkward talk with your flatmates! Set cleaning habits with your flatmates and make sure everyone is in charge of their own chores.</p>
+                <div class="tags">#Research #Insights #Gamification #Branding #Flatmates</div>
+            </a>
+            <a class="projectCard" href="glashh.html" data-track="card_click" data-project="glashh" data-location="grid">
+                <img src="Card3.png" alt="Glashh project">
+                <h3>Glashh</h3>
+                <p data-i18n="pGlashhDesc">Experience chess with a twist! Glashh lets you play and bet money or tokens simultaneously, adding thrill to every move.</p>
+                <div class="tags">#Research #Feature Analysis #Branding #Chess&amp;Bet #Iterations</div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Tools list hidden in the redesign (not deleted) — remove style="display:none;" to bring it back -->
+    <section style="display:none;" class="tools">
         <h3 data-i18n="toolsHeading">Tools</h3>
         <ul class="toolsList">
             <li>Figma</li>
@@ -176,16 +243,25 @@
         </ul>
     </section>
 
-    <section class="contact">
+    <!-- Contact block hidden in the redesign (not deleted) — remove style="display:none;" to bring it back -->
+    <section style="display:none;" class="contact">
         <h2 data-i18n="contactHeading">Looking for a Product Designer? Say hi.</h2>
         <a class="contactEmail" href="mailto:sundayclaudia@gmail.com">sundayclaudia@gmail.com</a>
         <a class="contactPhone" href="tel:+34652580403">+34 652 580 403</a>
     </section>
 
-    <footer class="site">
-        <span data-i18n="footerLocation">Barcelona, Spain</span>
-        <a href="https://www.linkedin.com/in/claudiadom/" target="_blank" rel="noopener" data-i18n="footerLinkedin">Add me on LinkedIn</a>
-        <a href="mailto:sundayclaudia@gmail.com">sundayclaudia@gmail.com</a>
+
+    <footer class="h2Footer" id="contact">
+        <a class="h2Talk" href="mailto:sundayclaudia@gmail.com" data-i18n="letsTalk">Let's talk</a>
+        <div class="h2FooterRow">
+            <span data-i18n="footerName">Claudia Sunday · Product designer</span>
+            <span class="h2FooterLinks">
+                <a href="https://www.linkedin.com/in/claudiadom/" target="_blank" rel="noopener">LinkedIn</a> ·
+                <a href="https://www.instagram.com/sun_____house/" target="_blank" rel="noopener">Instagram</a> ·
+                <a href="about.html">CV</a> ·
+                <a href="mailto:sundayclaudia@gmail.com">sundayclaudia@gmail.com</a>
+            </span>
+        </div>
     </footer>
 
     <script src="i18n.js"></script>
@@ -221,6 +297,15 @@
                 });
             }
 
+            var rail = document.getElementById('workRail');
+            var railPrev = document.getElementById('railPrev');
+            var railNext = document.getElementById('railNext');
+            if (rail && railPrev && railNext) {
+                function railStep() { var c = rail.querySelector('.h2Card'); return c ? c.getBoundingClientRect().width + 16 : 400; }
+                railPrev.addEventListener('click', function () { rail.scrollBy({ left: -railStep(), behavior: 'smooth' }); });
+                railNext.addEventListener('click', function () { rail.scrollBy({ left: railStep(), behavior: 'smooth' }); });
+            }
+
             var cgRight = document.getElementById('cgRight');
             var cgText = document.getElementById('cgText');
             var section = document.getElementById('ceramicsSection');
@@ -245,6 +330,13 @@
 
             var pageDict = {
                 en: {
+                    navAboutShort: "About", navWriteMe: "Write me", heroLatest: "Latest · Dogfy Diet", aboutLabel: "About me",
+                    factBasedLabel: "Based in", factRoleLabel: "Latest role", factRole: "Product designer at Dogfy Diet", factFocusLabel: "Focus", factLangLabel: "Languages", factLang: "English, Spanish, Catalan",
+                    workLabel: "Work", workHeading: "Products I've shaped, from research to release.",
+                    howLabel: "How I work", how1Title: "Questions first", how1Desc: "Customer research and A/B tests before pixels.",
+                    how2Title: "Systems second", how2Desc: "Design systems that keep design and front-end in sync.",
+                    how3Title: "Automation third", how3Desc: "Once it works, make it scale — for users and for the team.",
+                    letsTalk: "Let's talk", footerName: "Claudia Sunday · Product designer",
                     heroGreeting: "Hi! I'm", heroProductDesigner: "product designer",
                     heroAskQuestions: "Questions first, systems second, automation third.", heroFindMe: "located in",
                     heroTagline: "I design digital products where user needs, business goals and technology meet.",
@@ -274,6 +366,13 @@
                     afinmesImg: "afinmes-card-en.png"
                 },
                 es: {
+                    navAboutShort: "Sobre mí", navWriteMe: "Escríbeme", heroLatest: "Lo último · Dogfy Diet", aboutLabel: "Sobre mí",
+                    factBasedLabel: "Vivo en", factRoleLabel: "Último rol", factRole: "Product designer en Dogfy Diet", factFocusLabel: "Especialidad", factLangLabel: "Idiomas", factLang: "Inglés, castellano, catalán",
+                    workLabel: "Trabajo", workHeading: "Productos que he diseñado, de la investigación al lanzamiento.",
+                    howLabel: "Cómo trabajo", how1Title: "Preguntas primero", how1Desc: "Investigación con clientes y A/B tests antes que píxeles.",
+                    how2Title: "Sistemas después", how2Desc: "Design systems que mantienen diseño y front-end sincronizados.",
+                    how3Title: "Automatización al final", how3Desc: "Cuando funciona, hacer que escale — para los usuarios y para el equipo.",
+                    letsTalk: "Hablemos", footerName: "Claudia Sunday · Product designer",
                     heroGreeting: "¡Hola! Soy", heroProductDesigner: "product designer",
                     heroAskQuestions: "Preguntas primero, sistemas después, automatización al final.", heroFindMe: "en",
                     heroTagline: "Diseño productos digitales donde se encuentran las necesidades del usuario, los objetivos de negocio y la tecnología.",
@@ -303,6 +402,13 @@
                     afinmesImg: "afinmes-card-es.png"
                 },
                 ca: {
+                    navAboutShort: "Sobre mi", navWriteMe: "Escriu-me", heroLatest: "El més recent · Dogfy Diet", aboutLabel: "Sobre mi",
+                    factBasedLabel: "Visc a", factRoleLabel: "Últim rol", factRole: "Product designer a Dogfy Diet", factFocusLabel: "Especialitat", factLangLabel: "Idiomes", factLang: "Anglès, castellà, català",
+                    workLabel: "Feina", workHeading: "Productes que he dissenyat, de la recerca al llançament.",
+                    howLabel: "Com treballo", how1Title: "Preguntes primer", how1Desc: "Recerca amb clients i A/B tests abans que píxels.",
+                    how2Title: "Sistemes després", how2Desc: "Design systems que mantenen disseny i front-end sincronitzats.",
+                    how3Title: "Automatització al final", how3Desc: "Quan funciona, fer que escali — per als usuaris i per a l'equip.",
+                    letsTalk: "Parlem", footerName: "Claudia Sunday · Product designer",
                     heroGreeting: "Hola! Sóc", heroProductDesigner: "product designer",
                     heroAskQuestions: "Preguntes primer, sistemes després, automatització al final.", heroFindMe: "a",
                     heroTagline: "Dissenyo productes digitals on es troben les necessitats de l'usuari, els objectius de negoci i la tecnologia.",

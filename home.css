@@ -1,0 +1,195 @@
+/* HOME — "Statement" redesign (D2). Loaded only by index.html, every rule scoped to body.home2
+   so the case-study pages that share stylesheet.css stay untouched. */
+
+body.home2 {
+    --h2-ink: #0A0A0A;
+    --h2-grey: #8A8A85;
+    --h2-muted: #6B6B6B;
+    --h2-line: #E4E4E0;
+    --h2-bg: #FAFAF8;
+    --h2-maxw: 1376px;
+    background: var(--h2-bg);
+    color: var(--h2-ink);
+    font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+body.home2 section,
+body.home2 .h2Hero,
+body.home2 .h2Footer {
+    max-width: var(--h2-maxw);
+    margin: 0 auto;
+    padding: 0 32px;
+}
+body.home2 p { max-width: none; }
+
+/* NAV */
+body.home2 .navbar { background: var(--h2-bg); }
+body.home2 .navbar.scrolled { box-shadow: 0 1px 0 var(--h2-line); }
+body.home2 .navInner { max-width: var(--h2-maxw); padding: 16px 32px; }
+body.home2 .navbar.scrolled .navInner { padding-top: 10px; padding-bottom: 10px; }
+@media (min-width: 861px) {
+    body.home2 .navActions { gap: 20px; font-size: 15px; }
+    body.home2 .navbar ul { gap: 20px; }
+    body.home2 .navbar li { text-transform: none; font-size: 15px; font-weight: 400; letter-spacing: 0; }
+    body.home2 .navbar ul a { padding: 0; color: var(--h2-ink); }
+    body.home2 .langToggle { border: 0; border-radius: 0; overflow: visible; }
+    body.home2 .langToggle button {
+        padding: 4px 0; font-size: 15px; font-weight: 400; letter-spacing: 0;
+        color: var(--h2-muted); background: none;
+    }
+    body.home2 .langToggle button + button::before { content: "·"; margin: 0 6px; color: var(--h2-muted); }
+    body.home2 .langToggle button.active { background: none; color: var(--h2-ink); font-weight: 500; }
+    body.home2 .langToggle button:not(.active):hover { background: none; color: var(--h2-ink); }
+}
+body.home2 .nav-cta {
+    height: auto; padding: 12px 20px; font-size: 15px; font-weight: 500;
+    text-transform: none; letter-spacing: 0;
+    background: var(--h2-ink); border-color: var(--h2-ink); color: #fff;
+}
+
+/* HERO — latest case study */
+body.home2 .h2Hero { padding-top: 48px; }
+.h2HeroMedia {
+    display: block; position: relative; height: 560px;
+    border-radius: 28px; overflow: hidden; background: #E9E9E4;
+}
+.h2HeroMedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+.h2HeroMedia:hover img { transform: scale(1.02); }
+.h2Chip {
+    position: absolute; left: 24px; bottom: 24px;
+    background: #fff; color: var(--h2-ink); border-radius: 999px;
+    padding: 10px 16px; font-size: 14px; font-weight: 500;
+}
+
+/* shared bits */
+.h2Label { margin: 0 0 24px; font-size: 13px; color: var(--h2-muted); }
+.h2Title {
+    font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-size: clamp(36px, 4vw, 56px); line-height: 1; letter-spacing: -0.04em; max-width: 720px;
+}
+
+/* ABOUT */
+body.home2 .h2About { padding-top: 120px; }
+.h2Statement {
+    font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-size: clamp(40px, 5.4vw, 78px); line-height: 1.08; letter-spacing: -0.04em; color: var(--h2-ink);
+}
+.h2Statement .muted { color: var(--h2-grey); }
+.h2Statement .icon-img { height: 0.9em; width: auto; vertical-align: middle; display: inline-block; }
+.h2Statement .keepTogether { white-space: nowrap; }
+.h2Motto {
+    margin: 24px 0 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-size: clamp(28px, 3.2vw, 46px); line-height: 1.15; letter-spacing: -0.03em; color: var(--h2-grey);
+}
+.h2Tagline { margin: 32px 0 0; font-size: 18px; line-height: 1.6; color: var(--h2-ink); max-width: 68ch !important; }
+.h2Tagline .dotsep { color: var(--h2-muted); }
+.h2Ctas { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+.h2Btn {
+    display: inline-flex; align-items: center; height: 48px; padding: 0 24px; box-sizing: border-box;
+    border-radius: 999px; background: var(--h2-ink); color: #fff; border: 1.5px solid var(--h2-ink);
+    text-decoration: none; font-size: 15px; font-weight: 500; transition: opacity .15s, background .15s, color .15s;
+}
+.h2Btn:hover { opacity: .8; }
+.h2BtnOutline { background: transparent; color: var(--h2-ink); }
+.h2BtnOutline:hover { background: var(--h2-ink); color: #fff; opacity: 1; }
+.h2Facts {
+    margin: 72px 0 0; padding-top: 24px; border-top: 1px solid var(--h2-line);
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px;
+}
+.h2Facts dt { margin: 0 0 8px; font-size: 13px; color: var(--h2-muted); }
+.h2Facts dd { margin: 0; font-size: 17px; color: var(--h2-ink); }
+
+/* WORK rail */
+body.home2 .h2Work { max-width: none; padding: 140px 0 0; }
+.h2WorkHead {
+    max-width: var(--h2-maxw); margin: 0 auto; padding: 0 32px; box-sizing: border-box;
+    display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: flex-end;
+}
+.h2WorkHead .h2Label { margin-bottom: 16px; }
+.h2Arrows { display: flex; gap: 8px; }
+.h2Arrow {
+    width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--h2-line);
+    background: #fff; color: var(--h2-ink); font-size: 18px; cursor: pointer; transition: background .15s;
+}
+.h2Arrow:hover { background: #F0F0EC; }
+.h2Rail {
+    margin-top: 40px; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+    padding: 0 max(32px, calc((100vw - var(--h2-maxw)) / 2 + 32px)) 8px;
+    scroll-padding-left: max(32px, calc((100vw - var(--h2-maxw)) / 2 + 32px));
+    scrollbar-width: none;
+}
+.h2Rail::-webkit-scrollbar { display: none; }
+.h2Card {
+    flex: 0 0 580px; max-width: 82vw; scroll-snap-align: start;
+    display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--h2-ink);
+}
+.h2CardMedia { display: block; height: 440px; border-radius: 24px; overflow: hidden; margin-bottom: 8px; }
+.h2CardMedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.h2Contain img { object-fit: contain; }
+/* portrait card: width follows the image's own ratio so the whole picture shows */
+.h2CardPortrait { flex: 0 0 auto; }
+.h2CardPortrait .h2CardMedia { width: auto; align-self: flex-start; }
+.h2Card:hover .h2CardMedia img { transform: scale(1.03); }
+.h2CardName { font-size: 17px; font-weight: 500; }
+.h2CardTag { font-size: 14px; color: var(--h2-muted); }
+
+/* HOW I WORK */
+body.home2 .h2How { padding-top: 140px; }
+.h2How .h2Label { margin-bottom: 16px; }
+.h2HowGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.h2HowCard {
+    background: #fff; border-radius: 24px; padding: 32px; min-height: 280px; box-sizing: border-box;
+    display: flex; flex-direction: column; justify-content: space-between;
+}
+.h2HowNum { font-size: 14px; color: var(--h2-muted); }
+.h2HowCard h3 {
+    margin: 0 0 10px; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-size: clamp(30px, 2.8vw, 40px); letter-spacing: -0.03em; line-height: 1.05; color: var(--h2-ink);
+}
+.h2HowCard p { margin: 0; font-size: 16px; line-height: 1.55; color: #444; }
+.h2HowDark { background: var(--h2-ink); }
+.h2HowDark h3 { color: #fff; }
+.h2HowDark p { color: #D4D4D4; }
+.h2HowDark .h2HowNum { color: #BDBDBD; }
+
+/* OUT OF OFFICE — the original section, just placed in the new container */
+body.home2 #ceramicsSection { padding-top: 140px; border-top: 0; }
+body.home2 #ceramicsSection > h2 { border-top: 1px solid var(--h2-line); padding-top: 48px; color: var(--h2-ink); }
+body.home2 #ceramicsSection .sub { color: var(--h2-muted); max-width: 720px; }
+
+/* FOOTER */
+body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
+.h2Talk {
+    display: block; text-decoration: none; color: var(--h2-ink);
+    font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-size: clamp(72px, 13vw, 200px); line-height: 0.9; letter-spacing: -0.06em;
+    transition: opacity .2s;
+}
+.h2Talk:hover { opacity: .7; }
+.h2FooterRow {
+    margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--h2-line);
+    display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: var(--h2-muted);
+}
+.h2FooterRow a { color: var(--h2-muted); text-decoration: none; }
+.h2FooterRow a:hover { color: var(--h2-ink); }
+
+/* TABLET / MOBILE */
+@media (max-width: 860px) {
+    body.home2 .navInner { padding: 12px 20px; }
+    .h2Facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .h2HowGrid { grid-template-columns: minmax(0, 1fr); }
+    .h2HowCard { min-height: 200px; }
+}
+@media (max-width: 720px) {
+    body.home2 section, body.home2 .h2Hero, body.home2 .h2Footer { padding-left: 20px; padding-right: 20px; }
+    body.home2 .h2Hero { padding-top: 16px; }
+    .h2HeroMedia { height: 300px; border-radius: 20px; }
+    body.home2 .h2About { padding-top: 64px; }
+    .h2Facts { margin-top: 48px; gap: 20px; }
+    body.home2 .h2Work, body.home2 .h2How { padding-top: 88px; }
+    .h2WorkHead { padding: 0 20px; }
+    .h2Arrows { display: none; }
+    .h2Rail { padding: 0 20px 8px; scroll-padding-left: 20px; margin-top: 28px; }
+    .h2CardMedia { height: 360px; border-radius: 20px; }
+    body.home2 #ceramicsSection { padding-top: 88px; }
+    body.home2 .h2Footer { padding-top: 104px; padding-bottom: 40px; }
+}
