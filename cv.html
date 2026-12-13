@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Clàudia Domingo Ruiz — CV</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500&display=swap" rel="stylesheet">
+<style>
+/* CV in the home's style: one A4 page. Print it (Cmd+P, no margins) or with headless Chrome to get the PDF. */
+@page { size: A4; margin: 0; }
+:root {
+    --ink: #0A0A0A; --muted: #6B6B6B; --grey: #8A8A85; --line: #E4E4E0; --bg: #FAFAF8;
+    --beige: #F4EFE6;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { background: #E9E9E4; font-family: Inter, "Helvetica Neue", Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page {
+    width: 210mm; height: 297mm; margin: 24px auto; padding: 11mm 14mm 10mm; overflow: hidden;
+    background: var(--bg); display: flex; flex-direction: column;
+    font-size: 8pt; line-height: 1.4;
+}
+@media print { body { background: var(--bg); } .page { margin: 0; } }
+a { color: inherit; text-decoration: none; }
+
+/* top bar, like the nav */
+.top { display: flex; justify-content: space-between; align-items: center; font-size: 8.4pt; }
+.brand { display: flex; align-items: center; gap: 7px; font-weight: 500; }
+.brand img { height: 12px; }
+.top .web { color: var(--muted); }
+
+/* statement, like the home h1 */
+.hero { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; margin-top: 6mm; }
+.label { font-size: 7.6pt; color: var(--muted); margin: 0 0 2.2mm; }
+h1 {
+    margin: 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500;
+    font-size: 21pt; line-height: 1.06; letter-spacing: -0.035em;
+}
+h1 .m { color: var(--grey); }
+h1 img { height: 0.72em; vertical-align: -0.04em; margin-left: 0.22em; }
+.photo { width: 26mm; }
+.photo img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+
+/* facts row, like the home "Based in / Latest role…" */
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 5mm 0 0; padding-top: 2.8mm; border-top: 1px solid var(--line); }
+.facts dt { font-size: 7.2pt; color: var(--muted); margin-bottom: 0.6mm; }
+.facts dd { margin: 0; font-size: 8.4pt; }
+
+/* sections: sticky-title layout from About, title left, content right */
+.sec { display: grid; grid-template-columns: 34mm 1fr; gap: 6mm; margin-top: 4.5mm; padding-top: 2.8mm; border-top: 1px solid var(--line); }
+h2 { margin: 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 11.5pt; letter-spacing: -0.02em; line-height: 1.15; }
+
+.job + .job { margin-top: 2.6mm; }
+.jobHead { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+h3 { margin: 0; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 10.2pt; letter-spacing: -0.015em; }
+h3 .m, .muted { color: var(--muted); }
+.date { font-size: 7.6pt; color: var(--muted); white-space: nowrap; }
+.place { font-size: 7.6pt; color: var(--grey); margin: 0 0 0.8mm; }
+ul { margin: 0; padding: 0; list-style: none; color: #444; }
+li { position: relative; padding-left: 3.2mm; }
+li + li { margin-top: 0.2mm; }
+li::before { content: "·"; position: absolute; left: 0.6mm; color: var(--grey); }
+li b { font-weight: 500; color: var(--ink); }
+
+.edu { margin: 0; padding: 0; list-style: none; }
+.edu li { padding: 1.05mm 0; display: flex; justify-content: space-between; gap: 4mm; border-bottom: 1px solid var(--line); color: var(--ink); }
+.edu li:first-child { padding-top: 0; }
+.edu li::before { content: none; }
+.edu li:last-child { border-bottom: 0; padding-bottom: 0; }
+.edu .t { font-weight: 500; }
+.edu .s { color: var(--muted); }
+
+/* skills as the home "How I work" cards: white / beige / black */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: auto; padding-top: 4.5mm; }
+.card { background: #fff; border-radius: 4mm; padding: 4mm 4.5mm; min-height: 27mm; display: flex; flex-direction: column; }
+.card.beige { background: var(--beige); }
+.card.dark { background: var(--ink); color: #fff; }
+.card .num { font-size: 7.2pt; color: var(--muted); }
+.card.dark .num { color: #BDBDBD; }
+.card h4 { margin: 5mm 0 1.4mm; font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 12pt; letter-spacing: -0.025em; }
+.card p { margin: 0; color: #444; line-height: 1.5; }
+.card.dark p { color: #D4D4D4; }
+.card p .muted { color: var(--grey); }
+
+.foot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 4mm; }
+.talk { font-family: "Inter Tight", Inter, sans-serif; font-weight: 500; font-size: 14pt; letter-spacing: -0.035em; }
+.foot .contact { font-size: 8pt; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="page">
+    <div class="top">
+        <span class="brand"><img src="LOGO.svg" alt="">Claudia Sunday</span>
+        <a class="web" href="https://www.claudiasunday.com">claudiasunday.com</a>
+    </div>
+
+    <div class="hero">
+        <div>
+            <h1><span class="m">Hi! I'm</span> Clàudia Domingo Ruiz<span class="m">, aka</span> Sunday<img src="LOGO.svg" alt=""><span class="m">,</span>
+                product designer &amp; UX engineer <span class="m">located in</span> BCN</h1>
+        </div>
+        <div class="photo"><img src="cv-photo.jpg" alt="Clàudia Domingo"></div>
+    </div>
+
+    <dl class="facts">
+        <div><dt>Email</dt><dd><a href="mailto:sundayclaudia@gmail.com">sundayclaudia@gmail.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+34652580403">+34 652 580 403</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/claudiadom/">/in/claudiadom</a></dd></div>
+        <div><dt>Portfolio</dt><dd><a href="https://www.claudiasunday.com">claudiasunday.com</a></dd></div>
+    </dl>
+
+    <section class="sec">
+        <h2>Working history</h2>
+        <div>
+            <div class="job">
+                <div class="jobHead"><h3>Dogfy Diet <span class="m">· UX/UI Designer</span></h3><span class="date">Dec 2024 – present</span></div>
+                <p class="place">Barcelona</p>
+                <ul>
+                    <li><b>UX/UI optimization:</b> improved existing user flows and designed end-to-end experiences for new products.</li>
+                    <li><b>Platform consistency:</b> harmonized the UX/UI across platforms for a cohesive, seamless brand experience.</li>
+                    <li><b>UX documentation:</b> created and maintained UX documentation, style guides and design handoff specs.</li>
+                    <li><b>A/B testing:</b> designed, ran and analyzed A/B tests to validate design decisions with data.</li>
+                    <li><b>Marketing collaboration:</b> co-created and integrated digital campaigns within the product.</li>
+                    <li><b>UX QA &amp; IT alignment:</b> reviewed implementations with IT for functionality and high-fidelity design.</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="jobHead"><h3>Mecexis Studio <span class="m">· UX Designer &amp; Engineer</span></h3><span class="date">May 2023 – Jan 2024</span></div>
+                <p class="place">Barcelona – Cardedeu · Clients: startups</p>
+                <ul>
+                    <li>Developing business strategies</li>
+                    <li>Crafting design systems and interfaces</li>
+                    <li>Support in front-end and testing</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="jobHead"><h3>Ironhack <span class="m">· Teacher Assistant UX/UI Designer</span></h3><span class="date">Oct 2022 – Feb 2023</span></div>
+                <p class="place">Barcelona</p>
+                <ul>
+                    <li>Reinforced and guided students</li>
+                    <li>Organized group dynamics and managed teams (design critiques)</li>
+                    <li>Provided content to the teacher</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="jobHead"><h3>Kantar Worldpanel <span class="m">· Client Service Intern</span></h3><span class="date">Dec 2019 – May 2020</span></div>
+                <p class="place">Barcelona</p>
+                <ul>
+                    <li>Data panel extraction and analysis within the FMCG market</li>
+                    <li>Customized research studies, reports and client presentations</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec">
+        <h2>Academic history</h2>
+        <ul class="edu">
+            <li><span><span class="t">Idep Barcelona</span> <span class="s">· Graphic Design</span></span><span class="date">Feb 2024</span></li>
+            <li><span><span class="t">Button School</span> <span class="s">· Design System Program</span></span><span class="date">Apr 2023</span></li>
+            <li><span><span class="t">Ironhack</span> <span class="s">· Front-end Bootcamp</span></span><span class="date">Sep – Oct 2022</span></li>
+            <li><span><span class="t">Ironhack</span> <span class="s">· UX/UI Design Bootcamp</span></span><span class="date">Apr – Jun 2022</span></li>
+            <li><span><span class="t">UAB</span> <span class="s">· Master in Neuromarketing: applied research in business</span></span><span class="date">2019 – 2020</span></li>
+            <li><span><span class="t">Eserp</span> <span class="s">· Degree in Advertising, Marketing and PR · Erasmus, The Hague (2018)</span></span><span class="date">2015 – 2019</span></li>
+            <li><span><span class="t">Escola PROA</span> <span class="s">· Batxillerat Artístic</span></span><span class="date">2013 – 2015</span></li>
+        </ul>
+    </section>
+
+    <div class="cards">
+        <div class="card">
+            <span class="num">01</span>
+            <h4>Languages</h4>
+            <p>Catalan <span class="muted">· Native</span><br>Spanish <span class="muted">· Native</span><br>English <span class="muted">· Advanced</span><br>French <span class="muted">· Fluent</span></p>
+        </div>
+        <div class="card beige">
+            <span class="num">02</span>
+            <h4>Technical skills</h4>
+            <p>Figma<br>Adobe Illustrator &amp; Photoshop<br>User research &amp; testing</p>
+        </div>
+        <div class="card dark">
+            <span class="num">03</span>
+            <h4>Front-end skills</h4>
+            <p>HTML · CSS<br>Pug · Sass<br>Vibe coding with Claude</p>
+        </div>
+    </div>
+
+    <div class="foot">
+        <a class="talk" href="mailto:sundayclaudia@gmail.com">Let's talk ↗</a>
+        <span class="contact">sundayclaudia@gmail.com · +34 652 580 403</span>
+    </div>
+</main>
+</body>
+</html>
