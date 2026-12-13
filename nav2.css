@@ -1,0 +1,28 @@
+/* Shared "home" nav (logo + name, plain links, EN · ES · CAT, black pill).
+   Add class "nav2" to <nav class="navbar"> on any page that loads stylesheet.css.
+   Mirrors the body.home2 nav rules in home.css. */
+.navbar.nav2 { --n2-ink: #0A0A0A; --n2-muted: #6B6B6B; --n2-line: #E4E4E0; font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.navbar.nav2.scrolled { box-shadow: 0 1px 0 var(--n2-line); }
+.navbar.nav2 .navInner { max-width: 1376px; padding: 16px 32px; }
+.navbar.nav2.scrolled .navInner { padding-top: 10px; padding-bottom: 10px; }
+@media (min-width: 861px) {
+    .navbar.nav2 .navActions { gap: 20px; font-size: 15px; }
+    .navbar.nav2 ul { gap: 20px; }
+    .navbar.nav2 li { text-transform: none; font-size: 15px; font-weight: 400; letter-spacing: 0; }
+    .navbar.nav2 ul a { padding: 0; color: var(--n2-ink); }
+    .navbar.nav2 .langToggle { border: 0; border-radius: 0; overflow: visible; }
+    .navbar.nav2 .langToggle button { padding: 4px 0; font-size: 15px; font-weight: 400; letter-spacing: 0; color: var(--n2-muted); background: none; }
+    .navbar.nav2 .langToggle button + button::before { content: "\00B7"; margin: 0 6px; color: var(--n2-muted); }
+    .navbar.nav2 .langToggle button.active { background: none; color: var(--n2-ink); font-weight: 500; }
+    .navbar.nav2 .langToggle button:not(.active):hover { background: none; color: var(--n2-ink); }
+}
+.navbar.nav2 .nav-cta {
+    height: auto; padding: 12px 20px; font-size: 15px; font-weight: 500; text-transform: none; letter-spacing: 0;
+    background: var(--n2-ink); border-color: var(--n2-ink); color: #fff;
+}
+.navbar.nav2 .h2Brand { display: flex; align-items: center; gap: 12px; color: var(--n2-ink); text-decoration: none; }
+.navbar.nav2 .h2BrandMark { display: block; height: 34px; width: auto; transition: height .3s ease; }
+.navbar.nav2 .h2BrandName { font-size: 15px; font-weight: 500; color: var(--n2-ink); white-space: nowrap; }
+.navbar.nav2.scrolled .h2BrandMark { height: 28px; }
+@media (max-width: 860px) { .navbar.nav2 .navInner { padding: 12px 20px; } }
+@media (max-width: 420px) { .navbar.nav2 .h2BrandName { display: none; } }
