@@ -220,6 +220,9 @@ section, footer.site {
 @media (max-width: 720px) {
     .ceramicsGrid { grid-template-columns: 1fr; }
     .cgLeft { height: 420px; min-height: 0; }
+    /* Mobile: the text is always shown (no shrink/reveal on scroll) */
+    .cgRight, .cgRight.shrink { height: 400px; }
+    .cgText { max-height: none; opacity: 1; margin-top: 20px; }
 }
 
 /* PROJECTS */
