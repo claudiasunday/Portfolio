@@ -198,3 +198,12 @@ body.home2 .h2Footer { padding-top: 160px; padding-bottom: 56px; }
     body.home2 #ceramicsSection { padding-top: 88px; }
     body.home2 .h2Footer { padding-top: 104px; padding-bottom: 40px; }
 }
+
+/* Nav brand: logo + name (replaces the avatar on the home) */
+body.home2 .h2Brand { display: flex; align-items: center; gap: 12px; color: var(--h2-ink); text-decoration: none; }
+body.home2 .h2BrandMark { display: block; height: 34px; width: auto; transition: height .3s ease; }
+body.home2 .h2BrandName { font-size: 15px; font-weight: 500; color: var(--h2-ink); white-space: nowrap; }
+body.home2 .navbar.scrolled .h2BrandMark { height: 28px; }
+@media (max-width: 420px) { body.home2 .h2BrandName { display: none; } }
+/* lock before every "Work in progress" chip (CSS so it survives the language switch) */
+body.home2 .h2Chip[data-i18n="wipLabel"]::before { content: "\01F512"; margin-right: 6px; }
