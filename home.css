@@ -151,8 +151,9 @@ body.home2 .h2Work { max-width: none; padding: 140px 0 0; }
 .h2CardStatic { cursor: default; }
 .h2CardStatic:hover .h2CardMedia img { transform: none; }
 /* Cards that can't be opened yet look disabled */
-.h2CardStatic .h2CardMedia img { filter: grayscale(0.85); opacity: 0.8; }
-.h2CardStatic .h2CardMedia { filter: saturate(0.4); }
+.h2CardStatic .h2CardMedia img { filter: grayscale(0.3); opacity: 0.92; }
+.h2CardStatic .h2CardMedia::after { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, 0.1); pointer-events: none; }
+.h2CardStatic .h2Chip { z-index: 1; }
 .h2CardStatic .h2CardName, .h2CardStatic .h2CardTag { opacity: 0.5; }
 .h2CardName { font-size: 17px; font-weight: 500; }
 .h2CardTag { font-size: 14px; color: var(--h2-muted); }
